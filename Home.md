@@ -432,3 +432,41 @@ Open's the Synapse WebSocket with channel `name`. This function will not exist i
 ## Notes
 * `_G` and `shared` are replaced by Synapse with its own copy for security reasons. Use `getrenv()._G`/`getrenv().shared` if you want to access the original.
 * Always use `newcclosure` for metatable hooks - this is *required* to prevent detection methods and internal checks.
+
+
+blah blah blah, adding new stuff from examples posted in the discord
+```lua
+syn.queue_on_teleport("print'this will be printed after you TP'")
+```
+Example:
+```lua
+game:GetService("Players").LocalPlayer.OnTeleport:Connect(function(State)
+    if State == Enum.TeleportState.Started then
+        syn.queue_on_teleport("<script to execute after TP>")
+    end
+end)
+```
+
+Syn.Request
+```lua
+local response = syn.request(
+    {
+        Url = "http://httpbin.org/post",  -- This website helps debug HTTP requests
+        Method = "POST",
+        Headers = {
+            ["Content-Type"] = "application/json"  -- When sending JSON, set this!
+        },
+        Body = game:GetService("HttpService"):JSONEncode({hello = "world"})
+    }
+)
+    
+for i,v in pairs(response) do
+    print(i,v)
+    
+    if type(v) == "table" then
+        for i2,v2 in pairs(v) do
+            warn(i2,v2)
+        end
+    end
+end
+```
