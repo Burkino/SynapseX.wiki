@@ -10,7 +10,7 @@
 [*] Fixed crash when making the internal UI windows too small... lol.
 ```
 
-1,9,1
+1.9.1
 ```
 [*] Updated.
 [*] Fixed getsenv breaking with ModuleScripts.
