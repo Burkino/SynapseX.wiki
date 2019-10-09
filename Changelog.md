@@ -9,3 +9,10 @@
 [+] Added 'syn.queue_on_teleport' (see info in #beta-releases)
 [*] Fixed crash when making the internal UI windows too small... lol.
 ```
+
+1,9,1
+```
+[*] Updated.
+[*] Fixed getsenv breaking with ModuleScripts.
+[*] Fixed automated conversion w/ numbers in certain functions (ex: setclipboard) setting invalid values.
+```
