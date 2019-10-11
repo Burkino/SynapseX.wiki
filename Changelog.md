@@ -16,3 +16,8 @@
 [*] Fixed getsenv breaking with ModuleScripts.
 [*] Fixed automated conversion w/ numbers in certain functions (ex: setclipboard) setting invalid values.
 ```
+
+1.9.1b
+```
+[*] Fixed getcallingscript (now stop complaining wally SMH)
+```
