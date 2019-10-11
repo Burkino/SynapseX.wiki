@@ -21,3 +21,14 @@
 ```
 [*] Fixed getcallingscript (now stop complaining wally SMH)
 ```
+
+1.9.2
+```
+[*] Made attaching process more stable overall.
+```
+```
+IMPORTANT: This update requires a SX restart. Do not be alarmed by 'Outdated UI version', this is just to force you to restart SX. Thank you!
+(for beta users: please restart the UI as I didn't add that functionality to it)
+
+Note for UI devs: This update also has a required sxlib update. Thank you!
+```
