@@ -32,3 +32,13 @@ IMPORTANT: This update requires a SX restart. Do not be alarmed by 'Outdated UI 
 
 Note for UI devs: This update also has a required sxlib update. Thank you!
 ```
+
+1.9.2b
+```
+[*] Fixed wrong offset w/ teleports
+```
+
+1.9.2c
+```
+[*] Fixed yieldfunction instability problems
+```
