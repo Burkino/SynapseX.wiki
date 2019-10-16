@@ -42,3 +42,9 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 ```
 [*] Fixed yieldfunction instability problems
 ```
+
+1.9.3
+```
+[*] Updated.
+[!] I am aware about Windows 7 issues, update should be coming soon to fix that.
+```
