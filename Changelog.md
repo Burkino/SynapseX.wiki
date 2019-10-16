@@ -48,3 +48,13 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 [*] Updated.
 [!] I am aware about Windows 7 issues, update should be coming soon to fix that.
 ```
+
+1.9.3b
+```
+[*] Fixed HttpGet being broken. (aka some scripts not working)
+```
+
+1.9.3c
+```
+[*] (Hopefully) fixed D-03 injection issues.
+```
