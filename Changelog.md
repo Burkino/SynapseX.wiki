@@ -58,3 +58,12 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 ```
 [*] (Hopefully) fixed D-03 injection issues.
 ```
+
+1.9.4
+```
+[*] Fixed teleport instability issues. (finally)
+[*] Improved HWID spoofer in AutoLaunch. (enable from options)
+[*] Fixed various odd crashes with very specific scripts.
+
+[-] Removed ability to execute before ReplicatedFirst. (for now - i'm working on a better impl that shouldnt be horribly unstable)
+```
