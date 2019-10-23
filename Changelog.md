@@ -67,3 +67,8 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 
 [-] Removed ability to execute before ReplicatedFirst. (for now - i'm working on a better impl that shouldnt be horribly unstable)
 ```
+
+1.9.5
+```
+[*] Updated.
+```
