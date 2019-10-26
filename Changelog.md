@@ -72,3 +72,15 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 ```
 [*] Updated.
 ```
+1.9.6
+```
+[*] Fixed connections API:
+    getconnections
+    firesignal
+    <connection>.Function
+    <connection>.State
+    <connection>:Enable
+    <connection>:Disable
+    <connection>:Fire
+[*] Fixed firetouchinterest.
+```
