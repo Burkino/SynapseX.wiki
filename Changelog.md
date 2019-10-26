@@ -87,3 +87,9 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
 ```
 also connection:Enable/Disable should be more stable then it was before
 ```
+
+1.9.6b
+```
+[*] Fixed <connection>.Function/.State/:Fire crashing with certain events.
+[!] WARNING: <connection>.Function/.State can return nil now - please check for nil before using it further!
+```
