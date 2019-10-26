@@ -84,3 +84,6 @@ Note for UI devs: This update also has a required sxlib update. Thank you!
     <connection>:Fire
 [*] Fixed firetouchinterest.
 ```
+```
+also connection:Enable/Disable should be more stable then it was before
+```
