@@ -27,7 +27,11 @@ while wait(1) do
 end
 ```
 `WebSocket syn.websocket.connect(string url)` - Connects to the `url` specified. Errors if the connection fails.
+
 `WebSocket:Send(string Message)` - Sends `Message` to the server.
+
 `WebSocket:Close()` - Closes the connection with the server.
+
 `Event WebSocket.OnMessage` - Event is fired when a message is sent from the server.
+
 `Event WebSocket.OnClose` - Event is fired when the WebSocket is closed (either by WebSocket:Close or by the server)
