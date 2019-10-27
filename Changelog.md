@@ -93,3 +93,8 @@ also connection:Enable/Disable should be more stable then it was before
 [*] Fixed <connection>.Function/.State/:Fire crashing with certain events.
 [!] WARNING: <connection>.Function/.State can return nil now - please check for nil before using it further!
 ```
+
+1.9.7c
+```
+[+] Added WebSocket API - see #beta-releases for new documentation.
+```
