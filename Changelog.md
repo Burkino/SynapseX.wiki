@@ -104,3 +104,9 @@ also connection:Enable/Disable should be more stable then it was before
 [*] Updated.
 [!] Sorry about the long update - I had dental work today (not very epic) & didnt have time earlier to complete the update.
 ```
+
+SX v1.9.8 (UI only)
+```
+[*] Fixed CPU usage issue w/ UI.
+[*] Fixed crash on exit for some users.
+```
