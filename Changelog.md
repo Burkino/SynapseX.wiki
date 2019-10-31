@@ -98,3 +98,9 @@ also connection:Enable/Disable should be more stable then it was before
 ```
 [+] Added WebSocket API - see #beta-releases for new documentation.
 ```
+
+1.9.8
+```
+[*] Updated.
+[!] Sorry about the long update - I had dental work today (not very epic) & didnt have time earlier to complete the update.
+```
