@@ -110,3 +110,9 @@ SX v1.9.8 (UI only)
 [*] Fixed CPU usage issue w/ UI.
 [*] Fixed crash on exit for some users.
 ```
+
+
+1.9.8b
+```
+internal-changes only, beta release
+```
