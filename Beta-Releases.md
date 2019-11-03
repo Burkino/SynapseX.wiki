@@ -35,3 +35,10 @@ end
 `Event WebSocket.OnMessage` - Event is fired when a message is sent from the server.
 
 `Event WebSocket.OnClose` - Event is fired when the WebSocket is closed (either by WebSocket:Close or by the server)
+
+
+1.9.8b beta b1
+```
+[+] BETA: Added support for __namecall to SX scripts. Report any broken scripts that work in release to #beta-bugs-and-features.
+[!] This means that SX will call __namecall like it did before LuaU released. You might have to update your scripts if you want to intercept SX calls.
+```
