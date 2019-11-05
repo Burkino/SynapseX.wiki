@@ -116,3 +116,10 @@ SX v1.9.8 (UI only)
 ```
 internal-changes only, beta release
 ```
+
+1.9.9
+```
+[+] Added function attributes for namecall/future use - see #beta-releases for details.
+[*] Fixed compile-time error messages being empty.
+[*] Released __namecall compatibility to full release - report any issues in #bug-report w/ broken scripts. (make sure to test the attributes first)
+```
