@@ -123,3 +123,8 @@ internal-changes only, beta release
 [*] Fixed compile-time error messages being empty.
 [*] Released __namecall compatibility to full release - report any issues in #bug-report w/ broken scripts. (make sure to test the attributes first)
 ```
+
+1.9.9b
+```
+[*] Updated.
+```
