@@ -128,3 +128,15 @@ internal-changes only, beta release
 ```
 [*] Updated.
 ```
+
+1.9.9c
+```
+[+] Added functions 'syn.protect_gui' and 'syn.unprotect_gui'. See below for usage.
+```
+The new `syn.protect_gui` function protects your GUIs from recursive FindFirstChild-style attacks. After you call the function, recursive FFA calls from non-Synapse contexts will skip over your protected instances & all children of such instances.
+Usage:
+```
+local GUI = game:GetObjects("whatever")[1]
+syn.protect_gui(GUI) -- Its preferable to call protect_gui before your GUI is parented, but it is not required.
+GUI.Parent = game:GetService("CoreGui")
+```
