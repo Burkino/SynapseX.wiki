@@ -140,3 +140,9 @@ local GUI = game:GetObjects("whatever")[1]
 syn.protect_gui(GUI) -- Its preferable to call protect_gui before your GUI is parented, but it is not required.
 GUI.Parent = game:GetService("CoreGui")
 ```
+
+1.9.9d
+```
+[*] Updated.
+[!] Sorry about the late update - this update was pretty hard to due to a lot of things changing. Sorry.
+```
