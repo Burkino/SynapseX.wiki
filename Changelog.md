@@ -152,3 +152,9 @@ GUI.Parent = game:GetService("CoreGui")
 [*] Fixed random crashes with certain scripts.
 Also, please take the time to fill out the following form - I got a few reports of people being banned in the past few days and I don't want to take any chances. Thank you! [link redacted]
 ```
+
+1.10.0
+```
+[*] Updated.
+[!] Sorry for the really long update, guys. This update was quite hard - and I only got it fully working today. Report any issues in #bug-report.
+```
