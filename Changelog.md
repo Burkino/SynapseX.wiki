@@ -158,3 +158,11 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] Updated.
 [!] Sorry for the really long update, guys. This update was quite hard - and I only got it fully working today. Report any issues in #bug-report.
 ```
+
+1.10.1
+```
+[!] This update does some major changes on our backend that don't allow automated updating to this version. Restart S^X to get this version.
+    - Getting an error if you don't restart S^X is expected. Just restart S^X if you dont want to get it.
+[*] Fixed error spoofing.
+[*] Various other minor fixes.
+```
