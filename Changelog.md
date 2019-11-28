@@ -166,3 +166,10 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] Fixed error spoofing.
 [*] Various other minor fixes.
 ```
+
+1.10.1c
+```
+[*] Fixed internal UI crashing.
+[-] Removed internal explorer - its unstable and not used very much. Dex works just as well now, so just use that.
+(b was just bug fixes)
+```
