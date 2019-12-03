@@ -173,3 +173,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 [-] Removed internal explorer - its unstable and not used very much. Dex works just as well now, so just use that.
 (b was just bug fixes)
 ```
+
+1.10.1e
+```
+[*] Crashes should be fixed now. Report any new ones in #bug-report. Sorry for the inconvenience : /
+```
