@@ -178,3 +178,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Crashes should be fixed now. Report any new ones in #bug-report. Sorry for the inconvenience : /
 ```
+
+1.10.2
+```
+[*] Updated.
+```
