@@ -183,3 +183,9 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Updated.
 ```
+
+1.10.2d
+```
+[*] Fixed dumpstring.
+[!] Fixed potential security issue with AutoLaunch that could of affected you if you used S^X from 1.10.2 (Wednesday) until this update was released last night. We suggest changing your alt if you want to be 100% safe. (since it could potentially lead to bans) Note that AutoAttach and regular injection was not affected by this.
+```
