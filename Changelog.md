@@ -199,3 +199,9 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Updated.
 ```
+
+1.10.4b
+```
+[*] Fixed getloadedmodules.
+[*] Improved speed at the 'injecting...' phase - say if it got any quicker for you in #general.
+```
