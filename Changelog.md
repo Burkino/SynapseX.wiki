@@ -205,3 +205,14 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] Fixed getloadedmodules.
 [*] Improved speed at the 'injecting...' phase - say if it got any quicker for you in #general.
 ```
+
+1.10.5
+```
+[!] This was supposed to be released yesterday but I did not have the time - sorry!
+[*] Fixed teleport crashing/random errors on teleports. Report if they still happen in #bug-report.
+[*] Fixed stuck on scanning issues.
+[*] Attempted to make injection even faster - please report if it got any faster for you in #general.
+[*] Fixed firetouchinterest (again...)
+[*] AutoExecute now is before ReplicatedFirst (again)
+[*] Enjoy the fixes - more coming soon!
+ ```
