@@ -216,3 +216,9 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] AutoExecute now is before ReplicatedFirst (again)
 [*] Enjoy the fixes - more coming soon!
  ```
+
+1.10.6
+```
+[*] Fixed various bugs/issues with injection and similar.
+[!] We recommend you restart S^X before using this update. It is not required for this update, but we highly recommend it.
+```
