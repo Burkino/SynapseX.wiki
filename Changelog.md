@@ -222,3 +222,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] Fixed various bugs/issues with injection and similar.
 [!] We recommend you restart S^X before using this update. It is not required for this update, but we highly recommend it.
 ```
+
+1.10.6c
+```
+[*] Did some server updates - sorry about the downtime! You should be able to use S^X now.
+```
