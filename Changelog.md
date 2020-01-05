@@ -227,3 +227,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Did some server updates - sorry about the downtime! You should be able to use S^X now.
 ```
+
+1.10.6d
+```
+[*] Fixed 'Internal error with whitelist' issue with some users.
+```
