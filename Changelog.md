@@ -232,3 +232,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Fixed 'Internal error with whitelist' issue with some users.
 ```
+
+1.10.8
+```
+[*] Updated.
+```
