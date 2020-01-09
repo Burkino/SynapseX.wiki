@@ -237,3 +237,7 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Updated.
 ```
+
+1.10.8c
+```[*] Fixed the kicking/crashing issues - sorry for the inconvenience.
+```
