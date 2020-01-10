@@ -239,8 +239,10 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 
 1.10.8c
-```[*] Fixed the kicking/crashing issues - sorry for the inconvenience.
+```
+[*] Fixed the kicking/crashing issues - sorry for the inconvenience.
 ```
 1.10.8d
-```[*] Fixed issue with old processes being stuck in the background after leaving a game - this should fix random S^X crash boxes long times after you exit.
+```
+[*] Fixed issue with old processes being stuck in the background after leaving a game - this should fix random S^X crash boxes long times after you exit.
 ```
