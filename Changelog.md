@@ -252,3 +252,12 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Updated.
 ```
+
+1.10.10
+```
+[*] Updated.
+[*] Fixed kicks from large amount of HttpGet/HttpPost usage.
+[!] This update does a lot of internal changes that may break paid/secured scripts - if they do break, please report them to your scripts developer, not us. (as they relied on undocumented/internal features)
+[*] Added back name field to debug.getinfo (allows you to get local function names for both SX and non-SX functions)
+[*] Added local function name to SX stack traces.
+```
