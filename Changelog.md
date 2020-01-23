@@ -261,3 +261,13 @@ Also, please take the time to fill out the following form - I got a few reports 
 [*] Added back name field to debug.getinfo (allows you to get local function names for both SX and non-SX functions)
 [*] Added local function name to SX stack traces.
 ```
+
+1.10.10b
+```
+[*] More internal changes - it hopefully shouldn't break anything, report if it does.
+```
+
+1.10.10c
+```
+[*] Fixed issues with getfenv calls.
+```
