@@ -271,3 +271,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Fixed issues with getfenv calls.
 ```
+
+1.10.11
+```
+[*] Updated.
+```
