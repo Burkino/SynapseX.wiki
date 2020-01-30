@@ -276,3 +276,8 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Updated.
 ```
+
+1.10.11b 
+```
+[*] No changes, this just forces the update I sent above. Enjoy! (Something about being detected in some games (not Roblox itsself), broken signature)
+```
