@@ -286,3 +286,29 @@ Also, please take the time to fill out the following form - I got a few reports 
 ```
 [*] Fixed the above issue. (Some breaking change, same thing from previous update)
 ```
+
+1.10.12
+```
+[*] Fixed issues with the previous update (again)
+[+] Added 'continue' statement - allows you to move on to the next iteration in the for loop without using a temporary variable (this was added to studio so I added it here too)
+
+[*] UI Changes (restart the UI to get them):
+  [+] Added continue statement to syntax highlighting.
+  [*] Added more functions into intellisense.
+  [-] Removed ingame chat option (it has been disabled for over 3 months now, forgot to remove it from the UI)
+```
+example:
+```lua
+-- simple
+sum = 0
+for i = 1, 10 do
+    if i == 5 then continue end
+    sum = sum + i
+end
+print(sum == 50)
+```
+
+1.10.12b
+```
+[*] Fixed error messages being corrupted.
+```
