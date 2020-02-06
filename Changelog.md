@@ -312,3 +312,8 @@ print(sum == 50)
 ```
 [*] Fixed error messages being corrupted.
 ```
+
+1.10.13
+```
+[*] Updated.
+```
