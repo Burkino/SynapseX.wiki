@@ -317,3 +317,11 @@ print(sum == 50)
 ```
 [*] Updated.
 ```
+
+1.10.14
+```
+[*] Updated.
+[*] Fixed getsenv on ModuleScripts.
+[*] Made Syn-Fingerprint header public on syn.request. (allows you to get a users HWID)
+[!] Sorry about the late update - there was a few issues that made it take longer.
+```
