@@ -325,3 +325,8 @@ print(sum == 50)
 [*] Made Syn-Fingerprint header public on syn.request. (allows you to get a users HWID)
 [!] Sorry about the late update - there was a few issues that made it take longer.
 ```
+
+1.10.14b
+```
+I don't know, server was deleted, probably fixing something
+```
