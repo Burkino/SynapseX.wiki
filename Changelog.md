@@ -330,3 +330,9 @@ print(sum == 50)
 ```
 I don't know, server was deleted, probably fixing something
 ```
+
+1.10.15
+```
+[*] Updated.
+maybe some other stuff that I can't see because auto join is broken
+```
