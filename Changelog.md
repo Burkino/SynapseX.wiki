@@ -328,11 +328,16 @@ print(sum == 50)
 
 1.10.14b
 ```
-[*] Changed non-recoverable constants (ie userdatas or similar) to empty strings ("") instead of nil's to prevent certain table functions breaking. Please note that if there are any legitimate nil constants in the function, the nil's will still be there.
+[*] Probably fixed something
 ```
 
 1.10.15
 ```
 [*] Updated.
+[*] Changed non-recoverable constants (ie userdatas or similar) to empty strings ("") instead of nil's to prevent certain table functions breaking. Please note that if there are any legitimate nil constants in the function, the nil's will still be there.
+```
+
+1.10.15c
+```
 [*] Hopefully fixed getconnections for good. If any events still crash when calling getconnections, please file a bug report. Thanks.
 ```
