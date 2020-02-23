@@ -328,11 +328,11 @@ print(sum == 50)
 
 1.10.14b
 ```
-I don't know, server was deleted, probably fixing something
+[*] Changed non-recoverable constants (ie userdatas or similar) to empty strings ("") instead of nil's to prevent certain table functions breaking. Please note that if there are any legitimate nil constants in the function, the nil's will still be there.
 ```
 
 1.10.15
 ```
 [*] Updated.
-maybe some other stuff that I can't see because auto join is broken
+[*] Hopefully fixed getconnections for good. If any events still crash when calling getconnections, please file a bug report. Thanks.
 ```
