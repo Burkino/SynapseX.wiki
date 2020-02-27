@@ -341,3 +341,9 @@ print(sum == 50)
 ```
 [*] Hopefully fixed getconnections for good. If any events still crash when calling getconnections, please file a bug report. Thanks.
 ```
+
+1.10.16
+```
+[*] Updated.
+[!] A lot of things changed this update - please report in the support system if there is bugs with scripts/similar that DID NOT OCCUR last update. Thanks!
+```
