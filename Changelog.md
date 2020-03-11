@@ -362,9 +362,10 @@ print(sum == 50)
 🎉 2.0.0 🎉
 ```
 [*] Decompiler out of beta, released to public
+more?
 ```
 
 2.0.0b
 ```
-¯\_(ツ)_/¯
+¯\_(ツ)_/¯ will update when bot verifies
 ```
