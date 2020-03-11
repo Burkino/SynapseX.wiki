@@ -365,7 +365,6 @@ print(sum == 50)
   [*] You do not need to enable beta releases for this.
   [!] Only 64-bit systems are supported as of currently - sorry for the inconvenience.
 [*] Made whitelist faster in the process - enjoy!
-more?
 ```
 
 2.0.0b
