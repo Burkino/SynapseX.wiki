@@ -361,11 +361,15 @@ print(sum == 50)
 
 🎉 2.0.0 🎉
 ```
-[*] Decompiler out of beta, released to public
+[+] ITS HERE. Synapse X's long awaited decompiler is now in public beta! Please report issues as bug reports in support.
+  [*] You do not need to enable beta releases for this.
+  [!] Only 64-bit systems are supported as of currently - sorry for the inconvenience.
+[*] Made whitelist faster in the process - enjoy!
 more?
 ```
 
 2.0.0b
 ```
-¯\_(ツ)_/¯ will update when bot verifies
+[*] Fixed debug.*upvalue(s) functions.
+[*] Should fix the weird crashes that were happening since earlier today.
 ```
