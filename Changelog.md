@@ -358,3 +358,8 @@ print(sum == 50)
 [*] Fixed getspecialinfo.
 [*] Should also fix saveinstance crashes.
 ```
+
+🎉 2.0.0 🎉
+```
+[*] Decompiler out of beta, released to public
+```
