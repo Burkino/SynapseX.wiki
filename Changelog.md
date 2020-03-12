@@ -372,3 +372,8 @@ print(sum == 50)
 [*] Fixed debug.*upvalue(s) functions.
 [*] Should fix the weird crashes that were happening since earlier today.
 ```
+
+2.0.0c
+```
+[*] Fixed debug.setupvalue not working in rare cases.
+```
