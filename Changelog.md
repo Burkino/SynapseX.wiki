@@ -382,3 +382,8 @@ print(sum == 50)
 ```
 [*] Updated.
 ```
+
+2.0.1b
+```
+[*] Fixed getspecialinfo/saveinstance crashes.
+```
