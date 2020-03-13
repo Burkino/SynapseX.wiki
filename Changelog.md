@@ -377,3 +377,8 @@ print(sum == 50)
 ```
 [*] Fixed debug.setupvalue not working in rare cases.
 ```
+
+2.0.1
+```
+[*] Updated.
+```
