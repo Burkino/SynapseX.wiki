@@ -448,6 +448,7 @@ end)
 ```
 
 Syn.Request
+https://developer.roblox.com/en-us/api-reference/function/HttpService/RequestAsync
 ```lua
 local response = syn.request(
     {
