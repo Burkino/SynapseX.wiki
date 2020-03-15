@@ -387,3 +387,9 @@ print(sum == 50)
 ```
 [*] Fixed getspecialinfo/saveinstance crashes.
 ```
+
+2.0.1c
+```
+[*] Fixed error spoofing (shouldnt ban on strucid anymore)
+(use internal UI to get errors)
+```
