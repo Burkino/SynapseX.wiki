@@ -393,3 +393,8 @@ print(sum == 50)
 [*] Fixed error spoofing (shouldnt ban on strucid anymore)
 (use internal UI to get errors)
 ```
+
+2.0.1d
+```
+[*] Hopefully made 'Checking whitelist...' faster - say in #general if it decreased.
+```
