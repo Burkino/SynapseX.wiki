@@ -1,3 +1,8 @@
+Better Synapse Docs: https://synapsexdocs.github.io
+
+
+
+
 
 ## Intro
 - Most of this is found within other popular software of the same kind as ours. Most of the functions existed in the previous iteration of Synapse.
