@@ -398,3 +398,8 @@ print(sum == 50)
 ```
 [*] Hopefully made 'Checking whitelist...' faster - say in #general if it decreased.
 ```
+
+2.0.2
+```
+[*] Updated.
+```
