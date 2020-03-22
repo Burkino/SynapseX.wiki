@@ -403,3 +403,8 @@ print(sum == 50)
 ```
 [*] Updated.
 ```
+
+2.0.2c
+```
+[*] Fixed crashes w/ getsenv on non-running LocalScripts.
+```
