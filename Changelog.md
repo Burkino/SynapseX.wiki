@@ -411,6 +411,7 @@ print(sum == 50)
 
 2.1.0
 ```
+[*] Fixed error spoofing not working with autoattach - no more bans on Strucid!
 [!] This is the 2nd part of the 2.0 update that we were working on, and we are happy to announce it is ready to release!
 [+] Brand new, state of the art UI!
   [+] Added full tabs support, with unsaved edits notifications, etc.
@@ -436,4 +437,7 @@ Known bugs/features which will be implemented:
 [*] Script bar scrollers are broken.
 [*] TopMost support (forgot to add that)
 [*] Script hub images scale improperly
+```
+```
+[*] You can still use Monaco if you like, the interface between them is almost the same. I'll tell in #themes-discussion how to do this if you want.
 ```
