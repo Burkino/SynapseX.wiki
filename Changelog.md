@@ -431,3 +431,9 @@ A few notes for theme designers/similar:
 [*] The new editor is at Editor.html, not Monaco.html.
 [*] Theme support will be coming soon.
 ```
+```
+Known bugs/features which will be implemented:
+[*] Script bar scrollers are broken.
+[*] TopMost support (forgot to add that)
+[*] Script hub images scale improperly
+```
