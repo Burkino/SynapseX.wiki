@@ -441,3 +441,11 @@ Known bugs/features which will be implemented:
 ```
 [*] You can still use Monaco if you like, the interface between them is almost the same. I'll tell in #themes-discussion how to do this if you want.
 ```
+
+2.1.0b2
+```
+[*] Fixed console scroll issue.
+[+] Added support for topmost enable/disable.
+[+] Added support for toggling to old UI (as requested)
+[!] Scrollbars should be fixed soon, its a design issue I cant easily fix. Enjoy!
+```
