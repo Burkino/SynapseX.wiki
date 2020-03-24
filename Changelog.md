@@ -449,3 +449,8 @@ Known bugs/features which will be implemented:
 [+] Added support for toggling to old UI (as requested)
 [!] Scrollbars should be fixed soon, its a design issue I cant easily fix. Enjoy!
 ```
+2.1.0b3
+```
+[*] Added auto-refresh to scripts folder.
+[!] Exceptions will now be copied to your clipboard - please DM me them when they happen!
+```
