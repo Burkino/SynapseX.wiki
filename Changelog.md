@@ -408,3 +408,26 @@ print(sum == 50)
 ```
 [*] Fixed crashes w/ getsenv on non-running LocalScripts.
 ```
+
+2.1.0
+```
+[!] This is the 2nd part of the 2.0 update that we were working on, and we are happy to announce it is ready to release!
+[+] Brand new, state of the art UI!
+  [+] Added full tabs support, with unsaved edits notifications, etc.
+  [+] New editor (no more monaco) - error detection added, etc.
+  [+] Added prompts for closing files/clearing your editor (these can be turned off in options)
+  [+] Editor has built in support for many predefined themes.
+  [+] Output redirection works with built in console now aswell. Use printconsole to go to the UI.
+  [+] Added support for keybinds - Ctrl + S & Ctrl + O work as expected now w/ editor.
+[!] Your options will be reset with the new update. Please reconfigure them with the new options menu.
+[!] PLEASE REPORT ANY BUGS YOU FIND - we did private beta testing before this, but we want to make sure you guys have the best experience possible. Have fun!
+```
+```
+https://cdn.discordapp.com/attachments/548685445425397786/692039256176328754/ewsntzgg.png 
+https://cdn.discordapp.com/attachments/548685445425397786/692039256381718618/w8078thd.png
+```
+```
+A few notes for theme designers/similar:
+[*] The new editor is at Editor.html, not Monaco.html.
+[*] Theme support will be coming soon.
+```
