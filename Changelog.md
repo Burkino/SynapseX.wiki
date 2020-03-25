@@ -410,7 +410,7 @@ print(sum == 50)
 ```
 2.1.0 -- UI Updates
 ```
-https://github.com/Burkino/SynapseX/wiki/UI_Updates
+https://github.com/Burkino/SynapseX/wiki/New-UI-updates
 ```
 2.1.0b
 ```
