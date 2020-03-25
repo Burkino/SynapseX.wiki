@@ -52,3 +52,8 @@ b5
 ```
 [*] Fixed 'IBrowser' exception.
 ```
+b6
+```
+[*] Fixed 'HResult' exception
+[*] Fixed 'base64' exception
+```
