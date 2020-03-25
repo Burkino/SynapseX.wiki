@@ -463,3 +463,8 @@ Known bugs/features which will be implemented:
 ```
 [*] Fixed 'IBrowser' exception.
 ```
+2.1.0b
+```
+[!] This is mostly an internal update, but you must restart the UI for this update. Sorry for the inconvenience.
+[!] This fixes the crashing on injection issue for some AMD processors.
+```
