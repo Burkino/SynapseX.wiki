@@ -409,7 +409,7 @@ print(sum == 50)
 [*] Fixed crashes w/ getsenv on non-running LocalScripts.
 ```
 
-2.1.0
+2.1.0b1 -- UI updates
 ```
 [*] Fixed error spoofing not working with autoattach - no more bans on Strucid!
 [!] This is the 2nd part of the 2.0 update that we were working on, and we are happy to announce it is ready to release!
@@ -442,15 +442,24 @@ Known bugs/features which will be implemented:
 [*] You can still use Monaco if you like, the interface between them is almost the same. I'll tell in #themes-discussion how to do this if you want.
 ```
 
-2.1.0b2
+b2
 ```
 [*] Fixed console scroll issue.
 [+] Added support for topmost enable/disable.
 [+] Added support for toggling to old UI (as requested)
 [!] Scrollbars should be fixed soon, its a design issue I cant easily fix. Enjoy!
 ```
-2.1.0b3
+b3
 ```
 [*] Added auto-refresh to scripts folder.
 [!] Exceptions will now be copied to your clipboard - please DM me them when they happen!
+```
+b4
+```
+[*] Fixed 'index must not be negative' exception.
+[*] SxLib update
+```
+b5
+```
+[*] Fixed 'IBrowser' exception.
 ```
