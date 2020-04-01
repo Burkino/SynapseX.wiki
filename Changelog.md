@@ -426,3 +426,9 @@ https://github.com/Burkino/SynapseX/wiki/New-UI-updates
 ```
 [*] Updated.
 ```
+2.1.2b
+```
+[*] Fixed issue with newcclosure crashing with empty errors (thx wally for finding)
+[*] Fixed getnamecallmethod crashing if one was never set (returns nil in that case now)
+New script dumper in script hub thanks to 166308933596741632
+```
