@@ -418,7 +418,11 @@ https://github.com/Burkino/SynapseX/wiki/New-UI-updates
 [!] This fixes the crashing on injection issue for some AMD processors.
 [*] HWID algorithm change, Syn-Fingerprint header for requests
 ```
-2.1.1.
+2.1.1
+```
+[*] Updated.
+```
+2.1.2
 ```
 [*] Updated.
 ```
