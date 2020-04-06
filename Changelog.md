@@ -432,3 +432,8 @@ https://github.com/Burkino/SynapseX/wiki/New-UI-updates
 [*] Fixed getnamecallmethod crashing if one was never set (returns nil in that case now)
 New script dumper in script hub thanks to 166308933596741632
 ```
+
+2.1.2e
+```
+[+] Added 'Syn-User-Identifier' header to syn.request - this is similar to Syn-Fingerprint, but does not change between PCs. Pretty useful as a way to identify Synapse accounts for cross-PC save data/etc.
+```
