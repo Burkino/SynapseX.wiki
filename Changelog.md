@@ -437,3 +437,10 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [+] Added 'Syn-User-Identifier' header to syn.request - this is similar to Syn-Fingerprint, but does not change between PCs. Pretty useful as a way to identify Synapse accounts for cross-PC save data/etc.
 ```
+
+2.1.3
+```
+[*] Updated.
+[*] Fixed __len metamethod not working with SX code. (old af issue, im surprised no one contacted me before about that)
+[!] Update took longer then usual due to me finding + fixing quite a few bugs that happened due to this update. Please note I only update SX after all issues are fixed.
+```
