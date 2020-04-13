@@ -483,3 +483,19 @@ local GUI = game:GetObjects("whatever")[1]
 syn.protect_gui(GUI) -- Its preferable to call protect_gui before your GUI is parented, but it is not required.
 GUI.Parent = game:GetService("CoreGui")
 ```
+
+syn.secure_call
+```
+Pushed a new function - reinject S^X twice to get it.
+syn.secure_call - I saw skids start to add getfenv/context checks to their modules, this will counter that. Simply pass the function itself, an environment to spoof as, and arguments after. See example below on Rogue Lineage.
+```
+```lua
+local KeyHandler = require(game:GetService("ReplicatedStorage").Assets.Modules.KeyHandler)
+local PlayerName = game:GetService("Players").LocalPlayer.Name
+local FakeEnv = getsenv(game:GetService("Workspace").Live[PlayerName].CharacterHandler.Input)
+
+local Result = syn.secure_call(KeyHandler, FakeEnv)
+local Event = syn.secure_call(Result.getKey, FakeEnv, "ApplyFallDamage", "plum")
+
+--do whatever
+```
