@@ -444,3 +444,14 @@ New script dumper in script hub thanks to 166308933596741632
 [*] Fixed __len metamethod not working with SX code. (old af issue, im surprised no one contacted me before about that)
 [!] Update took longer then usual due to me finding + fixing quite a few bugs that happened due to this update. Please note I only update SX after all issues are fixed.
 ```
+
+2.1.4
+```
+[*] Updated.
+[!] A lot of things changed this update - report broken scripts! We did a lot of testing before this update, but we want to make sure everything 100% works.
+```
+
+2.1.4b
+```
+[*] Should of fixed scripts crashing w/ new update, report in DMs if any still are broken (but worked in 2.1.3)
+```
