@@ -499,3 +499,8 @@ local Event = syn.secure_call(Result.getKey, FakeEnv, "ApplyFallDamage", "plum")
 
 --do whatever
 ```
+
+firetouchinterest
+```lua
+firetouchinterest(<part you touch with> game.Players.LocalPlayer.Character.HumanoidRootPart, <part you want to touch> workspace.Part, <0 = true, 1 = false>)
+```
