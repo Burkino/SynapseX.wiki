@@ -456,3 +456,7 @@ New script dumper in script hub thanks to 166308933596741632
 [*] Should of fixed scripts crashing w/ new update, report in DMs if any still are broken (but worked in 2.1.3)
 [*] Fixed firetouchinterest.
 ```
+```
+- isluau now returns a constant true - you should just remove calls to this in your scripts, non-luau is never coming back
+- debug.*locals will be completely removed in a few weeks, not just error
+```
