@@ -454,4 +454,5 @@ New script dumper in script hub thanks to 166308933596741632
 2.1.4b
 ```
 [*] Should of fixed scripts crashing w/ new update, report in DMs if any still are broken (but worked in 2.1.3)
+[*] Fixed firetouchinterest.
 ```
