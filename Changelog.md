@@ -471,3 +471,8 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Updated.
 ```
+
+2.1.5b
+```
+[*] Fixed weird crashes on teleport/exit (sorry bout it taking a while, was a few issues that caused the same thing to happen)
+```
