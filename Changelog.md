@@ -466,3 +466,8 @@ New script dumper in script hub thanks to 166308933596741632
 - argument change to syn.secure_call - instead of passing an environment for the 2nd parameter, pass a LocalScript instead. (you can likely keep using the same as before, just dont getsenv() it)
 - added "support" for lua type info - it will just be treated as whitespace and ignored, but you can use it
 ```
+
+2.1.5
+```
+[*] Updated.
+```
