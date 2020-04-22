@@ -460,3 +460,9 @@ New script dumper in script hub thanks to 166308933596741632
 - isluau now returns a constant true - you should just remove calls to this in your scripts, non-luau is never coming back
 - debug.*locals will be completely removed in a few weeks, not just error
 ```
+
+2.1.4c
+```
+- argument change to syn.secure_call - instead of passing an environment for the 2nd parameter, pass a LocalScript instead. (you can likely keep using the same as before, just dont getsenv() it)
+- added "support" for lua type info - it will just be treated as whitespace and ignored, but you can use it
+```
