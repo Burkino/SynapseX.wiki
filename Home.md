@@ -492,11 +492,12 @@ syn.secure_call - I saw skids start to add getfenv/context checks to their modul
 ```lua
 local KeyHandler = require(game:GetService("ReplicatedStorage").Assets.Modules.KeyHandler)
 local PlayerName = game:GetService("Players").LocalPlayer.Name
-local FakeEnv = getsenv(game:GetService("Workspace").Live[PlayerName].CharacterHandler.Input)
+local FakeEnv = game:GetService("Workspace").Live[PlayerName].CharacterHandler.Input
 
 local Result = syn.secure_call(KeyHandler, FakeEnv)
 local Event = syn.secure_call(Result.getKey, FakeEnv, "ApplyFallDamage", "plum")
 
+-- only change was to remove getsenv on line 3
 --do whatever
 ```
 
