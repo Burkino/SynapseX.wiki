@@ -476,3 +476,17 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Fixed weird crashes on teleport/exit (sorry bout it taking a while, was a few issues that caused the same thing to happen)
 ```
+
+2.1.5c
+```
+[!] We told you guys we would keep you updated on the banwave that happened a few days ago, here it is. This update should fix the issue that caused the 6.25% of users that were affected last time.
+- Of course, nothing can be for certain, this included. We recommend you to keep using the same precautions until the next banwave (whenever that will be)
+- If you do not know already, the "precautions" are incredibly simple:
+    - Enable AutoLaunch (AutoAttach is **NOT** AutoLaunch)
+    - Make a new account on a VPN w/ a fresh browser instance (does NOT matter which one you use, just make sure its a system wide one)
+        - I personally recommend Firefox containers for a fresh browser instance. Just make sure you make a new container specifically for that new account.
+    - Whenever you play, join with a VPN (you don't need to use the same location as you signed up with, just make sure you are not on your home IP)
+    - Done!
+[*] Fixed crash with debug.getupvalues
+[*] Fixed parsing issue with type.
+```
