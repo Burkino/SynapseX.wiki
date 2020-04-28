@@ -549,7 +549,7 @@ will be documented soon™
 [!] Please note what I said earlier: HWID spoofing ONLY works with AutoLaunch. You do not get this protection otherwise.
 ```
 
-1.5.0c - 1.9.0 - The missing changelogs
+**# 1.5.0c - 1.9.0 - The missing changelogs**
 
 1.9.0
 ```
