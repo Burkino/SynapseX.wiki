@@ -1043,3 +1043,8 @@ New script dumper in script hub thanks to 166308933596741632
 [*] Fixed crash with debug.getupvalues
 [*] Fixed parsing issue with type.
 ```
+
+2.1.6
+```
+[*] Updated.
+```
