@@ -1,4 +1,4 @@
-Turtle had 1.5.0 - 1.9.0
+Turtle had 1.5.0c (b2) - 1.8.0d
 Also these look better https://synapsexdocs.github.io/changelog/
 
 1.0.0
