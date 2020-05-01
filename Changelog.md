@@ -1062,3 +1062,8 @@ New script dumper in script hub thanks to 166308933596741632
 [*] Fixed UI crashing if there is an injection error. (took long enough)
 [*] Hopefully fixed gray screens w/ new UI - should alert users that they need to install VS redistributable now.
 ```
+
+2.1.6b (b3)
+```
+[*] Fixed issue with legacy UI exceptions.
+```
