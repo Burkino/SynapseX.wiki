@@ -1,3 +1,6 @@
+Turtle had 1.5.0 - 1.9.0
+Also these look better https://synapsexdocs.github.io/changelog/
+
 1.0.0
 ```
 [!] No changelogs for the official first release [!]
@@ -549,7 +552,347 @@ will be documented soon™
 [!] Please note what I said earlier: HWID spoofing ONLY works with AutoLaunch. You do not get this protection otherwise.
 ```
 
-**# 1.5.0c - 1.9.0 - The missing changelogs**
+1.5.0c (b2)
+```
+[*] This update mostly does backend security changes - if you have any problems with logging in, please contact me.
+```
+
+1.5.1
+```
+[*] Updated.
+[*] Sorry about the late update, more stuff was changed then usual. I might of messed a function or two up, please report that in #bug-report if that is the case.
+```
+
+1.5.1 (b2)
+```
+[*] Fixed crash on inject for Windows 7 systems. Make sure to restart the Synapse X application in order to get this update.
+```
+
+1.5.1 (b3)
+```
+[*] Fixed crash with getloadedmodules.
+[*] Fixed getsenv with LocalScripts not working.
+[*] Make sure to restart the Synapse X application for this update.
+```
+
+1.5.2
+```
+[*] Added script hub to internal UI (see pic below)
+[*] Fixed autoexec scripts not running when teleporting with only the internal UI open
+[*] Fixed autoattach checkbox being attached to the autolaunch checkbox (lol)
+[*] If you get double autoexec when using the launcher, restart Synapse, I did a patch to fix this in autolaunch.
+```
+
+1.5.2b
+```
+[*] Fixed crash on inject for some users.
+[*] Make sure to restart the Synapse X application for this update.
+```
+
+1.5.3
+```
+[*] Updated.
+[+] Added firetouchinterest.
+[+] Fixed is_synapse_function breaking with Synapse CClosures (again)
+```
+
+1.5.3b
+```
+[*] Fixed various crashes with firetouchinterest.
+[+] Added proper error handling to firetouchinterest (lol)
+[+] Added definition for firetouchinterest in editor.
+```
+
+1.5.3b (b2)
+```
+[*] Fixed stuck on "Checking..." issues.
+[*] Fixed some users needing to launch Synapse as admin.
+[*] Fixed autolaunch breaking for those same users.
+```
+
+1.5.3c
+```
+[*] (Attempted) stability fixes. Report if crashes reduce with this update. (if not say so in #crash-report)
+```
+
+1.5.4
+```
+[*] New, much faster whitelist. Injection times should now be (at least) 4x less.
+[*] Report how much faster it is for you in #general.
+```
+
+1.5.5
+```
+[*] Updated.
+```
+
+1.6.0
+```
+[*] Hopefully improved injection and teleport stability by a lot. Hopefully we won't get 3+ crashes a minute now :^)
+[*] Autoexec will now always execute before ReplicatedFirst if you attach before the game loads.
+
+[*] Revamped the entire cryptographic APIs:
+
+syn.crypt.encrypt/syn.crypt.decrypt: Switched algorithm. Old encrypted text wont work anymore.
+syn.crypt.hash: Switched algorithm to SHA-384.
+syn.crypt.random: Added function to get secure random bytes. Use syn.crypt.random(x) to get a string with x cryptographically random bytes.
+syn.crypt.derive: Derives x bytes from password. Use syn.crypt.derive("password", x) to get a string with x bytes from the password. You should use this to get a key for the custom methods.
+New 'custom' APIs added:
+
+syn.crypt.custom.encrypt/syn.crypt.custom.decrypt: This now allows you to specify a range of algorithms to encrypt/decrypt your text with.
+Supported algorithms:
+
+aes-cbc
+aes-cfb
+aes-ctr
+aes-ofb
+aes-gcm (recommended)
+aes-eax
+
+blowfish-cbc
+
+blowfish-cfb
+blowfish-ofb
+You must specify a valid key and IV.
+
+[*] syn.crypt.custom.hash: This now allows you to specify a range of algorithms to hash your text with.
+
+[+] Added syn.request - This function is the same as HttpService:RequestAsync, but with a few extra features:
+```
+
+**#1.6.0 - 1.6.5 missing**
+
+1.6.5b
+```
+[*] Fixed crashing on inject issues for certain users with unicode usernames (again)
+[*] Internal improvements.
+```
+
+1.6.5c
+```
+[*] Add timeout parameter to the decompiler, example below. Timeout is measured in seconds.
+[*] Saveinstance uses a default timeout of 30 seconds now. You can overwrite this with the timeout table param, same as noscripts.
+```
+
+1.6.5d
+```
+[*] Patched stupid detection methods (nice try, though)
+```
+
+1.6.5e
+```
+[*] Fixed debug.getupvalue.
+[*] Added argument to getgc - allows you to return tables. Use getgc(true) to get tables within the GC list. Please note that this might cause instability as table GC'ing is quite weird and does not like being deref'd in a random script.
+[*] I know firetouchintrest is broke, I don't really know how to fix it (DefCon made it and I'm waiting for him to respond on how to update it) - should hopefully be fixed when he comes online. Thanks!
+```
+
+1.6.6
+```
+[*] Updated.
+```
+
+1.6.6b
+```
+[*] Fixed 'Script Dumper' crashing.
+[*] Fixed 'getloadedmodules'.
+```
+
+1.6.6c
+```
+[*] Speed improvements.
+For the newbies here: to update Synapse X, all you have to do is restart the Synapse X app. The rest is done automatically for you.
+```
+
+1.6.6d
+```
+[*] Fixed getspecialinfo (this should fix saveinstance crashes)
+[*] Fixed formatting on print/warn.
+```
+
+1.6.6e
+```
+[*] Fixed beta release breaking (0iq me)
+```
+
+1.6.7
+```
+[-] Removed setnonreplicatedproperty - it had no use and would break constantly anyway.
+See #beta-releases for some epic new info.
+```
+
+1.6.7 (UI)
+```
+[*] This UI update adds a new (and quite convenient) feature - you do not need to relaunch Synapse in order to update anymore! Only currently supported on non-beta UI, will do a beta UI update probably tommorow.
+Of course, you still have to relaunch the UI in order to get this new feature - lol.
+```
+
+1.6.8
+```
+[*] Updated.
+LuaU might be enabled on quite a few games soon, so save any games you wish to make scripts for now. Once its enabled LuaU execution will be pushed to release.
+```
+
+1.7.0
+```
+[*] Added LuaU execution to release. Enjoy!
+This is the first update to use the new non-relaunching auto-update system - tell in #general if it worked for you.
+```
+
+sxlib
+```
+This has a few breaking changes. See below.
+[*] Added the inline auto-update system to sxlib - this is auto done with SxLib.Attach().
+[*] Added a few events into attaching for this:
+
+NOT_RUNNING_LATEST_VER -> NOT_RUNNING_LATEST_VER_UPDATING: This is the new event to say an autoupdate is happening.
+UPDATING_DLLS: Obvious.
+NOT_UPDATED: This is if Synapse X detects an autoupdate but is not marked as updated yet (this usually will happen if Synapse is not updated yet, its the same as the load event)
+FAILED_TO_UPDATE: If an error happens during auto-updating. Tell the user to restart their UI.
+REINJECTING: This event will be fired when the update completes, and Synapse X can now re-inject. Note that a new parameter will be passed also - the new Synapse version.
+This changes the event signatures for Attach and Load to contain another parameter, as some events now send other useful info along with them
+[*] LoadEvent.READY now passes the Synapse X version in the other parameter.
+[*] AttachEvent.REINJECTING now passes the new Synapse X version in the other parameter.
+```
+1.7.0b
+```
+[*] Added function isluau - does what you expect.
+```
+
+1.7.1
+```
+[*] (BETA) Added early build of explorer - it is quite limited right now, but you are free to test if you wish. You can only edit string, boolean, and numeric properties right now, but more likely will be coming soon. Reparenting/etc will likely also be coming soon. Report crashes/issues with the explorer in #beta-bugs-and-features.
+[*] Fixed slowdown/FPS drops on LuaU enabled games.
+```
+
+1.7.2
+```
+[*] Added explorer icons for more instances (epic :sunglasses:)
+[*] Added getnamecallmethod/setnamecallmethod for LuaU games. Developers, please read #beta-releases for details on the new __namecall system.
+```
+
+1.7.3
+```
+[*] Updated.
+(reinject if you have Internal Error, forgot to push the server update lol)
+```
+
+1.7.3b
+```
+[*] Fixed debug.getupvalue/debug.setupvalue crashing on LuaU enabled games.
+[*] Error spoofing has been re-enabled on beta release. See #beta-releases for more information.
+```
+
+1.7.3c
+```
+[*] Fixed crashes on LuaU games with some scripts.
+```
+
+1.7.4
+```
+[*] Fixed off by one error with debug.*upvalue functions with numeric indices.
+[*] Fixed crashes/instability with debug.setupvalue on LuaU enabled games.
+```
+
+1.7.4b
+```
+[*] Fixed crashes/instability problems with obfuscated scripts on LuaU games.
+[*] Added 'long jump' support for LuaU games - you can now make functions much bigger (around 256x bigger then they used to be!) Enjoy!
+```
+
+1.7.5
+```
+[*] Updated.
+[*] Fixed various LuaU issues (thanks Inori for reporting them)
+Sorry about the really long update - there was a lot more to update then usual.
+```
+
+1.7.5b
+```
+[*] Fixed Synapse for realzys this time. Have fun! :)
+```
+
+1.7.6
+```
+[*] Fixed decompiler on non-LuaU games.
+[*] Fixed getsenv.
+[*] Fixed internal UI/explorer.
+[*] Fixed getscripts returning locked scripts.
+[*] Fixed require breaking.
+[*] Fixed crashes with debug.*stack.
+[*] Added 'no upvalue' hookfunction for certian functions that have no upvalues (tick, wait, etc). This will make hooking these functions much more stable.
+getloadedmodules still seems to be broke even though I wasted an hour trying to fix it. I'll try again later.
+Yes, I know about getconnnections/similar breaking. Expect a fix hopefully soon when DefCon finishes other projects.
+```
+
+1.7.7
+```
+[*] Fixed decompile/other yieldfunctions having instability/crashing problems.
+[*] Made Synapse take advantage of LuaU optimizations when possible - we can report that this (generally) increased script performance around 20%, and more specialized scripts can be up to 4.5x faster under certain conditions. Enjoy!
+```
+
+1.7.7b
+```
+[*] Fixed environment issues on LuaU games.
+[*] Fixed debug.*upvalues being 0 based on LuaU games (they should be 1 based like everything else now)
+[*] General speed improvements on Synapse API functions.
+```
+
+1.7.8
+```
+[*] Updated.
+[*] Make sure to report any bugs/issues in #bug-report. Thanks!
+(forgot to announce this aswell)
+[*] Fixed speed issues with 'isluau'.
+[*] Added error spoofing when Synapse detects .Error attempts.
+```
+
+1.7.8e
+```
+[*] Fixed very specific scripts causing kicks in LuaU games.
+(1.7.8d was an internal only update, no user changelogs)
+```
+
+1.7.9
+```
+[*] Fixed kicks after teleporting from certain games.
+```
+
+1.7.9b
+```
+[*] Made injection more stable.
+(you want to restart Synapse for this update - I edited some part that cannot be autoupdated without restarting)
+```
+
+1.7.9c
+```
+[*] Fixed bug with decompiling LinkedSource scripts.
+[*] Fixed crashing issue with hookfunction.
+```
+
+1.8.0
+```
+[*] Updated.
+[*] Fixed 'getloadedmodules' (this should fix the script dumper)
+[*] More fixes coming soon:tm:
+```
+
+1.8.0b
+```
+[*] Fixed getgc instability (again)
+```
+
+1.8.0c
+```
+[*] Fixed bug that caused debug.getupvalue/debug.setupvalue to crash if the script accidentally provides 0 instead of 1 as the index.
+[*] Attempted to improve getgc stability (again)
+[*] Breaking change: getgc by default will now only return functions, in order to return userdatas + tables please pass 'true' as an argument.
+```
+
+1.8.0d
+```
+[*] Removed ingame chat (nobody actually used it + it was a easy detection vector)
+[*] Temporarily removed the WebSocket API - expect it to be re-added hopefully soon with a better implementation.
+```
 
 1.9.0
 ```
