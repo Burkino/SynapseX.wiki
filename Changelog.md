@@ -1053,3 +1053,12 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Fixed getspecialinfo/saveinstance
 ```
+
+2.1.6b (b2)
+```
+[!] Much needed UI bugbash!
+[*] Improved UI loading speed - it should be significantly faster to open SX now.
+[*] Fixed internal UI not opening on multiple instances with AutoLaunch enabled.
+[*] Fixed UI crashing if there is an injection error. (took long enough)
+[*] Hopefully fixed gray screens w/ new UI - should alert users that they need to install VS redistributable now.
+```
