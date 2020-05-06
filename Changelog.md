@@ -1411,3 +1411,8 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Fixed issue with legacy UI exceptions.
 ```
+
+2.1.7
+```
+[*] Updated.
+```
