@@ -1416,3 +1416,9 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Updated.
 ```
+
+2.1.7b
+```
+[*] Fixed CPU usage bug while attached for non-AutoLaunch users.
+[!] This update requires a UI restart. Make sure to restart to get the fix!
+```
