@@ -57,3 +57,15 @@ b6
 [*] Fixed 'HResult' exception
 [*] Fixed 'base64' exception
 ```
+
+no version number, changes to legacy ui
+```
+[+] The legacy UI is now **fully resizable**! A lot of people have been requesting this for ages, and here it is.
+[+] Tab system from new UI has been ported over to the legacy UI.
+[+] Both UIs now use Ace, not Monaco.
+[*] TopMost now actually works & is an option.
+[*] Other various fixes.
+[!] If you get any weird errors on updating, delete your bin folder. I updated the CefSharp version in this update too, and it might cause unexpected breakage with an old version installed. Make sure to backup your theme first!
+[!] Theme devs: This update likely will break themes upon resizing. If you want to give ideas on how we can improve it with this new update, say in #themes-discussion.
+https://i.donaldjtrump.io/qamext1e.mp4
+```
