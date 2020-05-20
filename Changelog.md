@@ -1439,3 +1439,8 @@ New script dumper in script hub thanks to 166308933596741632
 [*] Actually fixed syn.protect_gui (lol)
 [*] Fixed race condition with certain yieldfunctions.
 ```
+
+2.1.9
+```
+[*] Updated.
+```
