@@ -1449,3 +1449,8 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 [*] Updated.
 ```
+
+2.1.10
+```
+No update note but it's assumed it fixed some security issues
+```
