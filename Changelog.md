@@ -1454,3 +1454,11 @@ New script dumper in script hub thanks to 166308933596741632
 ```
 No update note but it's assumed it fixed some security issues
 ```
+
+2.1.11
+```
+[*] Updated.
+[*] Decompiler (should?) be fixed - report any invalid bytecode/crashes.
+[*] Also report any more generic crashes as some annoying things changed this update.
+[!] This updates adds what I think is an attempt at native vector types - they aren't fully implemented yet but I expect them to come in the following weeks. More details will come as I get them.
+```
