@@ -1463,3 +1463,8 @@ No update note but it's assumed it fixed some security issues
 [!] This updates adds what I think is an attempt at native vector types - they aren't fully implemented yet but I expect them to come in the following weeks. More details will come as I get them.
 [+] Added <bool> isnetworkowner(<BasePart> Instance)
 ```
+
+2.1.11b
+```
+[*] Added <void> setsimulationradius(<float> radius, <float?> max_radius) - bypasses .Changed checks/similar
+```
