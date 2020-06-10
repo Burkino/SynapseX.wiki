@@ -1468,3 +1468,13 @@ No update note but it's assumed it fixed some security issues
 ```
 [*] Added <void> setsimulationradius(<float> radius, <float?> max_radius) - bypasses .Changed checks/similar
 ```
+
+2.1.12
+```
+[*] Updated.
+```
+
+2.1.12b
+```
+[*] Fixed crashes from last update.
+```
