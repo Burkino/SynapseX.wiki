@@ -1482,4 +1482,5 @@ No update note but it's assumed it fixed some security issues
 2.1.12c
 ```
 [*] Fixed stuff to work with unnamed esp and other scripts.
+[*] Fixed __namecall bug, should fix scripts that broke w/ last update
 ```
