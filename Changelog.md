@@ -1478,3 +1478,8 @@ No update note but it's assumed it fixed some security issues
 ```
 [*] Fixed crashes from last update.
 ```
+
+2.1.12c
+```
+[*] Fixed stuff to work with unnamed esp and other scripts.
+```
