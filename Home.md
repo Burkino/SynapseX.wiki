@@ -505,3 +505,13 @@ firetouchinterest
 ```lua
 firetouchinterest(<part you touch with> game.Players.LocalPlayer.Character.HumanoidRootPart, <part you want to touch> workspace.Part, <0 = true, 1 = false>)
 ```
+
+isnetworkowner
+```lua
+<bool> isnetworkowner(<BasePart> Instance)
+```
+
+setsimulationradius
+```lua
+<void> setsimulationradius(<float> radius, <float?> max_radius)
+```
