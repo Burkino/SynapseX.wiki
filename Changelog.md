@@ -1484,3 +1484,15 @@ No update note but it's assumed it fixed some security issues
 [*] Fixed stuff to work with unnamed esp and other scripts.
 [*] Fixed __namecall bug, should fix scripts that broke w/ last update
 ```
+
+2.2.0
+```
+[*] Fixed getconnections/firesignal w/ GetPropertyChangedSignal.
+[*] Fixed detection method(s) for syn.secure_call. No changes are neccassary from your end.
+[*] Fixed debug.getinfo.
+[*] Fixed issue w/ debug.getproto(s).
+[*] Add compound operators (+=, -=, *=, /=, %=, ^=) & increment operator (++). Note our implementation allows multiple assignments (a, b += 1, 3) unlike normal Luau.
+[+] Added Drawing type 'Quad' - check documentation for details.
+[+] (BETA) Added Drawing type 'Image' - check documentation for details.
+    - Our implementation of the image type is different from Proto's one, so make sure to check the docs.
+```
