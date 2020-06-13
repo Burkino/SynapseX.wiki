@@ -1496,3 +1496,8 @@ No update note but it's assumed it fixed some security issues
 [+] (BETA) Added Drawing type 'Image' - check documentation for details.
     - Our implementation of the image type is different from Proto's one, so make sure to check the docs.
 ```
+
+2.2.0b
+```
+[*] Changed 'Image' drawing object fields - PointA/PointB have been replaced with the standard Position/Size fields that are common to other Drawing objects.
+```
