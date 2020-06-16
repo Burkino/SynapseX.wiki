@@ -1501,3 +1501,16 @@ No update note but it's assumed it fixed some security issues
 ```
 [*] Changed 'Image' drawing object fields - PointA/PointB have been replaced with the standard Position/Size fields that are common to other Drawing objects.
 ```
+
+2.2.1
+```
+[+] Added get/sethiddenproperty. Allows you to get unscriptable/hidden properties.
+[*] Fixed more detection methods for syn.secure_call.
+[*] Fixed issue with internal UI drawing border around the window.
+```
+```
+Ex:
+local LocalPlayer = game:GetService("Players").LocalPlayer
+print(gethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate"))
+print(sethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate", "asd"))
+```
