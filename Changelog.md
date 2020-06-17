@@ -1514,3 +1514,8 @@ local LocalPlayer = game:GetService("Players").LocalPlayer
 print(gethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate"))
 print(sethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate", "asd"))
 ```
+
+2.2.2
+```
+[*] Updated.
+```
