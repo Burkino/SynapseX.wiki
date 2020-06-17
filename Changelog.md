@@ -1519,3 +1519,8 @@ print(sethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate", "asd"))
 ```
 [*] Updated.
 ```
+
+2.2.2b
+```
+[*] Fixed line numbers being wrong in error stack-traces.
+```
