@@ -490,15 +490,16 @@ Pushed a new function - reinject S^X twice to get it.
 syn.secure_call - I saw skids start to add getfenv/context checks to their modules, this will counter that. Simply pass the function itself, an environment to spoof as, and arguments after. See example below on Rogue Lineage.
 ```
 ```lua
-local KeyHandler = require(game:GetService("ReplicatedStorage").Assets.Modules.KeyHandler)
-local PlayerName = game:GetService("Players").LocalPlayer.Name
-local FakeEnv = game:GetService("Workspace").Live[PlayerName].CharacterHandler.Input
+--You can now pass a table instead of a script if you want to set certian features of the secure_call.
 
-local Result = syn.secure_call(KeyHandler, FakeEnv)
-local Event = syn.secure_call(Result.getKey, FakeEnv, "ApplyFallDamage", "plum")
-
--- only change was to remove getsenv on line 3
---do whatever
+local UIManager = game:GetService("ReplicatedFirst").UIManager
+local GetKey = rawget(getsenv(UIManager), "gk")
+local Result = syn.secure_call(GetKey, {
+  Script = UIManager, --Required, self-explanatory.
+  Environment = getsenv(UIManager), --Optional, defaults to getsenv(Script). You can pass a custom env to spoof as here.
+  LineNumber = 150 --Optional, defaults to a random line within the script bounds.
+}, "ApplyFallDamage")
+print(Result)
 ```
 
 firetouchinterest
