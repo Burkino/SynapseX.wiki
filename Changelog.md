@@ -1524,3 +1524,21 @@ print(sethiddenproperty(LocalPlayer, "CountryRegionCodeReplicate", "asd"))
 ```
 [*] Fixed line numbers being wrong in error stack-traces.
 ```
+
+no version number - changes to `secure_call`
+```
+[*] Fixed another detection method (Rogue should work now, see script above) -- honestly i have no idea what script
+[*] I also added some features to secure_call that a lot of people wanted, see below: 
+```
+```
+--You can now pass a table instead of a script if you want to set certian features of the secure_call.
+
+local UIManager = game:GetService("ReplicatedFirst").UIManager
+local GetKey = rawget(getsenv(UIManager), "gk")
+local Result = syn.secure_call(GetKey, {
+  Script = UIManager, --Required, self-explanatory.
+  Environment = getsenv(UIManager), --Optional, defaults to getsenv(Script). You can pass a custom env to spoof as here.
+  LineNumber = 150 --Optional, defaults to a random line within the script bounds.
+}, "ApplyFallDamage")
+print(Result)
+```
