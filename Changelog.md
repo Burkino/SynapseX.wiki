@@ -1542,3 +1542,15 @@ local Result = syn.secure_call(GetKey, {
 }, "ApplyFallDamage")
 print(Result)
 ```
+
+2.2.3
+```
+[*] Updated.
+[!] Note: Update was slower today due to a lot changing internally - I did a lot of testing to make sure nothing broke, but please report if I missed anything. Thanks!
+```
+
+2.2.3b
+```
+[*] Fixed hookfunction.
+[!] The SimulationRadius thing is not caused by SX - they made it hidden/deprecated it.
+```
