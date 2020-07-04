@@ -1554,3 +1554,9 @@ print(Result)
 [*] Fixed hookfunction.
 [!] The SimulationRadius thing is not caused by SX - they made it hidden/deprecated it.
 ```
+
+2.2.3c - reverted
+```
+no change log but ive heard they updated cURL versions which broke post requests on syn.request
+also heard that hookfunction kinda broke
+```
