@@ -1560,3 +1560,9 @@ print(Result)
 no change log but ive heard they updated cURL versions which broke post requests on syn.request
 also heard that hookfunction kinda broke
 ```
+
+2.2.4b (skipped 2.2.4)
+```
+[*] Updated.
+identity is 7 again, not 6
+```
