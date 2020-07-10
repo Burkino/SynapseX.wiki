@@ -1566,3 +1566,10 @@ also heard that hookfunction kinda broke
 [*] Updated.
 identity is 7 again, not 6
 ```
+
+2.2.5
+```
+[*] Fixed crashes when decompiling large amounts of scripts (i.e using script dumper)
+[*] Fixed secure_call detection method.
+[*] Fixed various other bugs.
+```
