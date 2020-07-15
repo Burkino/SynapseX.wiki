@@ -1573,3 +1573,8 @@ identity is 7 again, not 6
 [*] Fixed secure_call detection method.
 [*] Fixed various other bugs.
 ```
+
+2.2.6
+```
+[*] Updated.
+```
