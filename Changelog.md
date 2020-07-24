@@ -1583,3 +1583,10 @@ identity is 7 again, not 6
 ```
 [*] Updated.
 ```
+
+2.2.8
+```
+[+] Added BinaryString support to gethiddenproperty.
+[+] Added getproperties & gethiddenproperties - this will return a table of all the properties & values of the instance you specify.
+[*] Fixed & deprecated getspecialinfo (now implemented in Lua w/ gethiddenproperty, you can just use the hiddenprop functions instead)
+```
