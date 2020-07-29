@@ -1590,3 +1590,8 @@ identity is 7 again, not 6
 [+] Added getproperties & gethiddenproperties - this will return a table of all the properties & values of the instance you specify.
 [*] Fixed & deprecated getspecialinfo (now implemented in Lua w/ gethiddenproperty, you can just use the hiddenprop functions instead)
 ```
+
+2.2.9
+```
+[*] Updated.
+```
