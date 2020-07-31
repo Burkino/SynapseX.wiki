@@ -1600,3 +1600,9 @@ identity is 7 again, not 6
 ```
 [*] Fixed firetouchinterest.
 ```
+
+2.2.10
+```
+[*] Updated. :)
+[!] Do NOT use the age spoofer anymore, it HAS been patched and likely will get you banned if you try to use it.
+```
