@@ -1606,3 +1606,8 @@ identity is 7 again, not 6
 [*] Updated. :)
 [!] Do NOT use the age spoofer anymore, it HAS been patched and likely will get you banned if you try to use it.
 ```
+
+2.2.10b
+```
+[*] Fixed bug that caused hookfunction w/ CClosures to break randomly on certain games
+```
