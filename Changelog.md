@@ -1611,3 +1611,8 @@ identity is 7 again, not 6
 ```
 [*] Fixed bug that caused hookfunction w/ CClosures to break randomly on certain games
 ```
+
+2.2.11b (skipped 2.2.11)
+```
+[*] Updated.
+```
