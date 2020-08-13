@@ -1615,4 +1615,6 @@ identity is 7 again, not 6
 2.2.11b (skipped 2.2.11)
 ```
 [*] Updated.
+[*] FPS unlocker now syncs to your monitors refresh rate.
+[+] Added function 'setfpscap' (for some reason people wanted that)
 ```
