@@ -1618,3 +1618,9 @@ identity is 7 again, not 6
 [*] FPS unlocker now syncs to your monitors refresh rate.
 [+] Added function 'setfpscap' (for some reason people wanted that)
 ```
+
+2.2.12
+```
+[*] Updated.
+[!] Sorry for the few minute downtime.
+```
