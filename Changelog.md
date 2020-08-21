@@ -1631,3 +1631,8 @@ identity is 7 again, not 6
 [!] This update *significantly* redesigns how HttpGet/HttpPost works in SX, which will likely break anti-HttpSpy implementations. If some paid scripts crash/don't work after this update, please tell the developer that this is likely the cause.
 [*] Patched crashing when you called a SX yieldfunction within newcclosure.
 ```
+
+2.3.0b
+```
+[*] Fixed errors within SX yieldfunctions escaping pcall/xpcall. (this should fix HttpGet/HttpPost escaping pcall also)
+```
