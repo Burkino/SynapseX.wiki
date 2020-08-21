@@ -1624,3 +1624,10 @@ identity is 7 again, not 6
 [*] Updated.
 [!] Sorry for the few minute downtime.
 ```
+
+2.3.0
+```
+[*] Hopefully patched account stealing scripts for good this time around. Please report if there are any bypasses!
+[!] This update *significantly* redesigns how HttpGet/HttpPost works in SX, which will likely break anti-HttpSpy implementations. If some paid scripts crash/don't work after this update, please tell the developer that this is likely the cause.
+[*] Patched crashing when you called a SX yieldfunction within newcclosure.
+```
