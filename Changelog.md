@@ -1636,3 +1636,8 @@ identity is 7 again, not 6
 ```
 [*] Fixed errors within SX yieldfunctions escaping pcall/xpcall. (this should fix HttpGet/HttpPost escaping pcall also)
 ```
+
+2.3.0c
+```
+[*] Fixed crashes on doing .Function with a non-Lua connection (returns nil as it should now)
+```
