@@ -1640,4 +1640,6 @@ identity is 7 again, not 6
 2.3.0c
 ```
 [*] Fixed crashes on doing .Function with a non-Lua connection (returns nil as it should now)
+[-] Removed 'new' UI
+[*] Made changes to legacy ui
 ```
