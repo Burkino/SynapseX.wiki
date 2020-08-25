@@ -1641,5 +1641,5 @@ identity is 7 again, not 6
 ```
 [*] Fixed crashes on doing .Function with a non-Lua connection (returns nil as it should now)
 [-] Removed 'new' UI
-[*] Made changes to legacy ui
+[*] Made changes to legacy ui (confirm to clear/close, toggle discord auto join)
 ```
