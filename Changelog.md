@@ -1643,3 +1643,8 @@ identity is 7 again, not 6
 [-] Removed 'new' UI
 [*] Made changes to legacy ui (confirm to clear/close, toggle discord auto join)
 ```
+
+2.3.1
+```
+[*] Updated.
+```
