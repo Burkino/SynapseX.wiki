@@ -1653,3 +1653,8 @@ identity is 7 again, not 6
 ```
 [*] Fixed firetouchinterest.
 ```
+
+2.3.2
+```
+[*] Updated. (again)
+```
