@@ -1658,3 +1658,10 @@ identity is 7 again, not 6
 ```
 [*] Updated. (again)
 ```
+
+2.3.2d
+```
+[*] Fixed 'isnetworkowner'.
+[*] (Hopefully) "Fixed" 'setsimulationradius'. (please note sethiddenproperty != setsimulationradius)
+[*] Added .Function fix to .State and firesignal. (should hopefully fix crashes with those)
+```
