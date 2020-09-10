@@ -1665,3 +1665,8 @@ identity is 7 again, not 6
 [*] (Hopefully) "Fixed" 'setsimulationradius'. (please note sethiddenproperty != setsimulationradius)
 [*] Added .Function fix to .State and firesignal. (should hopefully fix crashes with those)
 ```
+
+2.3.4b (other versions skipped)
+```
+[*] Updated.
+```
