@@ -1,7 +1,3 @@
-Turtle had 1.5.0c (b2) - 1.8.0d
-
-Also these look better https://synapsexdocs.github.io/changelog/
-
 1.0.0
 ```
 [!] No changelogs for the official first release [!]
@@ -1675,4 +1671,9 @@ identity is 7 again, not 6
 ```
 [*] Updated.
 [*] Sorry for it being later then usual, had some things I had to fix w/ this one.
+```
+
+2.3.5b
+```
+[*] Fixed __namecall being broken w/ SX functions.
 ```
