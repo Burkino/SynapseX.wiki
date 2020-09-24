@@ -1677,3 +1677,9 @@ identity is 7 again, not 6
 ```
 [*] Fixed __namecall being broken w/ SX functions.
 ```
+
+2.3.6
+```
+[*] Updated.
+[*] Sorry for delay, had to fix quite a few things. (again)
+```
