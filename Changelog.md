@@ -1689,3 +1689,8 @@ identity is 7 again, not 6
 [*] Fixed decompile not working on certain LocalScripts ("no bytecode")
 [*] Fixed getloadedmodules.
 ```
+
+2.3.7
+```
+[*] Updated.
+```
