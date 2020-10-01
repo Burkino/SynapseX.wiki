@@ -1694,3 +1694,8 @@ identity is 7 again, not 6
 ```
 [*] Updated.
 ```
+
+2.3.7b
+```
+[*] Fixed __namecall issues.
+```
