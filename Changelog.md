@@ -1699,3 +1699,9 @@ identity is 7 again, not 6
 ```
 [*] Fixed __namecall issues.
 ```
+
+2.3.8
+```
+[*] Updated.
+[+] Added new saveinstance implementation. (should be much faster + more accurate)
+```
