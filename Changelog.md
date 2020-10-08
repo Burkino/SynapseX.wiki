@@ -1705,3 +1705,9 @@ identity is 7 again, not 6
 [*] Updated.
 [+] Added new saveinstance implementation. (should be much faster + more accurate)
 ```
+
+2.3.8b
+```
+[*] Fixed crashes from 2.3.8.
+[*] Fixed saveinstance not working when options were not specified.
+```
