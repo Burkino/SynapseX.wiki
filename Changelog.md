@@ -1711,3 +1711,8 @@ identity is 7 again, not 6
 [*] Fixed crashes from 2.3.8.
 [*] Fixed saveinstance not working when options were not specified.
 ```
+
+2.3.9b (Skipped 2.3.9)
+```
+[*] Updated.
+```
