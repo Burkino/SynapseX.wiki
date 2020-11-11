@@ -1727,3 +1727,9 @@ identity is 7 again, not 6
 [*] Updated.
 [+] Fixed 'getscriptclosure'
 ```
+
+2.3.13
+```
+[*] Updated.
+[+] Fixed .Function in getconnections.
+```
