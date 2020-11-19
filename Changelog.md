@@ -1743,3 +1743,8 @@ identity is 7 again, not 6
 ```
 [*] Fixed ping spike issues.
 ```
+
+2.3.15
+```
+[*] Updated. Sorry for the delay.
+```
