@@ -1748,3 +1748,8 @@ identity is 7 again, not 6
 ```
 [*] Updated. Sorry for the delay.
 ```
+
+2.3.15b
+```
+[*] Fixed crashes from last update & other API issues.
+```
