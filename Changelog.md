@@ -1773,3 +1773,8 @@ identity is 7 again, not 6
 
 [!] WARNING: While we did extensive testing for this update, we still recommend you take precautions for the next week or two. Use AutoLaunch and alts as you always do - sorry for the wait.
 ```
+
+2.3.19 (skipped 2.3.18)
+```
+[*] Updated.
+```
