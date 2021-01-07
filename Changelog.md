@@ -1783,3 +1783,8 @@ identity is 7 again, not 6
 ```
 [*] Fixed a few decompiler issues.
 ```
+
+2.3.24
+```
+[*] Updated.
+```
