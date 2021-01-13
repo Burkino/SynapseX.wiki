@@ -1794,3 +1794,8 @@ identity is 7 again, not 6
 [*] Fixed getconnections/firesignal.
 [*] Fixed all sorts of other bugs - report any new issues. Enjoy!
 ```
+
+2.4.2
+```
+[*] Updated.
+```
