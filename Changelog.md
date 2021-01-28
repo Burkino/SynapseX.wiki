@@ -1805,3 +1805,14 @@ identity is 7 again, not 6
 [*] Updated.
 [!] Sorry about the slower then usual update today.
 ```
+
+2.4.4
+```
+[*] Updated.
+[!] Sorry about the short downtime there!
+```
+
+2.4.4b
+```
+[*] Fixed crashes.
+```
