@@ -1816,3 +1816,18 @@ identity is 7 again, not 6
 ```
 [*] Fixed crashes.
 ```
+
+2.5.0
+```
+[+] Added <void> fireproximityprompt(<ProximityPrompt> prompt)
+  - Does what it says.
+[+] Added <Content> getsynasset(<string> path)
+  - Returns a Content string that allows for you to load custom images/videos/whatever else.
+[+] Added <string> getscripthash(<LocalScript/ModuleScript> script)
+  - Returns a SHA384 hash of the script. Allows you to detect changes to a script.
+[*] Patched syn.protect_gui bypasses.
+[*] Fixed getscriptclosure.
+[*] FPS now unlocks to double your monitors refresh rate.
+
+before you ask: getsynasset only works on your client, obviously
+```
