@@ -1831,3 +1831,8 @@ identity is 7 again, not 6
 
 before you ask: getsynasset only works on your client, obviously
 ```
+
+2.5.1
+```
+[*] Updated.
+```
