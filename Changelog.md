@@ -1846,3 +1846,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed firetouchinterest.
 ```
+
+2.5.3
+```
+[*] Updated.
+```
