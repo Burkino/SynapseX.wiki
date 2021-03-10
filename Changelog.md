@@ -1866,3 +1866,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.5.8
+```
+[*] Updated.
+```
