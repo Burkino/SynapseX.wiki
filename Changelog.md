@@ -1877,9 +1877,7 @@ before you ask: getsynasset only works on your client, obviously
 [*] Updated.
 ```
 
-Skipped 2.5.10
-
-2.5.11
+2.5.11 (skipped 2.5.10)
 ```
 [*] Updated.
 ```
