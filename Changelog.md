@@ -1876,3 +1876,10 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+Skipped 2.5.10
+
+2.5.11
+```
+[*] Updated.
+```
