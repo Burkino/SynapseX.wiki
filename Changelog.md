@@ -1886,3 +1886,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.5.12b (April Fools update?)
+```
+[*] To show support for the thousands of users of our competing products without a functioning decompiler, today we have decided to include a simulation decompiler to show what these users must suffer every day. We hope you will take this opportunity to reflect on your privilege of having such a functioning decompiler.
+```
