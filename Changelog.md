@@ -1895,4 +1895,6 @@ before you ask: getsynasset only works on your client, obviously
 2.5.12c
 ```
 [*] April fools! Hope you guys enjoyed this simulation.
+[*] Removed the simulation decompiler. We received support and raised awareness on the people unable to use an actually functioning decompiler.
+[+] Fixed decompiler issues starting on v2.5.12. Shouldn't produce invalid output anymore.
 ```
