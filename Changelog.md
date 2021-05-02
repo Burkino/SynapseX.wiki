@@ -1923,3 +1923,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed setfflag.
 ```
+
+2.5.17
+```
+[*] Updated.
+```
