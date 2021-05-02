@@ -1928,3 +1928,9 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.5.17b
+```
+[*] Fixed firesignal.
+[*] Fixed getconnections .Function/.State.
+```
