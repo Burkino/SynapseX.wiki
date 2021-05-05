@@ -1934,3 +1934,10 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed firesignal.
 [*] Fixed getconnections .Function/.State.
 ```
+
+2.5.18
+```
+[*] Updated.
+[!] Sorry for the later update.
+[+] This update also enables error spoofing globally now. To see errors, open the internal UI.
+```
