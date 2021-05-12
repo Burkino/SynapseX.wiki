@@ -1946,3 +1946,9 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.5.19b
+```
+[*] Fixed firetouchinterest.
+[*] Fixed issues with filesystem APIs not properly supporting UTF characters. Should now work without issue on all APIs.
+```
