@@ -1941,3 +1941,8 @@ before you ask: getsynasset only works on your client, obviously
 [!] Sorry for the later update.
 [+] This update also enables error spoofing globally now. To see errors, open the internal UI.
 ```
+
+2.5.19
+```
+[*] Updated.
+```
