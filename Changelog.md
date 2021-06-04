@@ -1972,3 +1972,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed getconnections/firesignal.
 ```
+
+2.5.24
+```
+[*] Updated.
+```
