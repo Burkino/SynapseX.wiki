@@ -1987,3 +1987,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed fireproximityprompt crashes.
 ```
+
+2.5.26
+```
+[*] Updated.
+```
