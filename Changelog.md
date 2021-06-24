@@ -1997,3 +1997,10 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.5.28
+```
+[*] Updated.
+[*] Fixed various detection methods.
+  - Note: Sorry for the somewhat long wait time for this
+```
