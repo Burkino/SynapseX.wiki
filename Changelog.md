@@ -2004,3 +2004,10 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed various detection methods.
   - Note: Sorry for the somewhat long wait time for this
 ```
+
+2.6.0
+```
+[*] Fixed debug.getinfo/debug.info crashes.
+[*] Fixed error spoofer issues.
+[+] New functions from debug library are now available without getrenv.
+```
