@@ -2011,3 +2011,8 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed error spoofer issues.
 [+] New functions from debug library are now available without getrenv.
 ```
+
+2.7.0 - https://github.com/Burkino/SynapseX/wiki/Update-2.7.0
+[*] Patched debug.info based detections for good. See below for what you need to do to patch your scripts.
+[*] Fixed stack traces not including SX functions.
+```
