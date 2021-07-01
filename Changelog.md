@@ -2013,6 +2013,12 @@ before you ask: getsynasset only works on your client, obviously
 ```
 
 2.7.0 - https://github.com/Burkino/SynapseX/wiki/Update-2.7.0
+```
 [*] Patched debug.info based detections for good. See below for what you need to do to patch your scripts.
 [*] Fixed stack traces not including SX functions.
+```
+
+2.8.0 - https://github.com/Burkino/SynapseX/wiki/Update-2.8.0
+```
+[+] This update adds ArgGuard, which is a new automated protection mechanism for metatable hooks which is designed to reduce code complexity required for them. See below for details.
 ```
