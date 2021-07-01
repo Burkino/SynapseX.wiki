@@ -33,3 +33,4 @@ OldNamecall = hookmetamethod(game, "__namecall", function(Self, ...)
 end)
 ```
 
+https://v3rmillion.net/showthread.php?tid=1124390
