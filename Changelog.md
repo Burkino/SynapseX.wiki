@@ -2022,3 +2022,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [+] This update adds ArgGuard, which is a new automated protection mechanism for metatable hooks which is designed to reduce code complexity required for them. See below for details.
 ```
+
+2.8.1
+```
+[*] Updated.
+```
