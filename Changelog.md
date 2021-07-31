@@ -2037,3 +2037,9 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Updated.
 ```
+
+2.9.0
+```
+[*] Updated.
+[!] As with all major updates, please post any issues you see/regressions that popped up after this update.
+```
