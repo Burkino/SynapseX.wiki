@@ -2043,3 +2043,12 @@ before you ask: getsynasset only works on your client, obviously
 [*] Updated.
 [!] As with all major updates, please post any issues you see/regressions that popped up after this update.
 ```
+
+2.9.0b
+```
+[*] Fixed setsimulationradius.
+[*] Fixed decompiler.
+[*] Fixed saveinstance.
+[*] Fixed script performance issues.
+[+] Improved performance in general.
+```
