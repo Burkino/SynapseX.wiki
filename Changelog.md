@@ -2052,3 +2052,8 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed script performance issues.
 [+] Improved performance in general.
 ```
+
+2.9.0c
+```
+[*] Fixed isnetworkowner.
+```
