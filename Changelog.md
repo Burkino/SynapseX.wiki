@@ -2057,3 +2057,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed isnetworkowner.
 ```
+
+2.9.1
+```
+[*] Updated.
+```
