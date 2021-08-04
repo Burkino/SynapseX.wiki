@@ -2063,3 +2063,9 @@ before you ask: getsynasset only works on your client, obviously
 [*] Updated.
 [*] Fixed setsimulationradius.
 ```
+
+2.9.1b
+```
+[*] Fixed random crashes caused by last update.
+[*] Fixed stack traces being missing from errors.
+```
