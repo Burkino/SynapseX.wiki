@@ -2061,4 +2061,5 @@ before you ask: getsynasset only works on your client, obviously
 2.9.1
 ```
 [*] Updated.
+[*] Fixed setsimulationradius.
 ```
