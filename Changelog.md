@@ -2069,3 +2069,10 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed random crashes caused by last update.
 [*] Fixed stack traces being missing from errors.
 ```
+
+2.9.2
+```
+[*] Updated.
+[!] Sorry for the long wait for this one. We thank you guys for your patience!
+[!] Repeat from last time: As with all major updates, please post any issues you see/regressions that popped up after this update.
+```
