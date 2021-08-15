@@ -2076,3 +2076,11 @@ before you ask: getsynasset only works on your client, obviously
 [!] Sorry for the long wait for this one. We thank you guys for your patience!
 [!] Repeat from last time: As with all major updates, please post any issues you see/regressions that popped up after this update.
 ```
+
+2.9.2b
+```
+[*] Fixed debug.info crashing.
+[*] Fixed getcallingscript crashing/not returning correct results.
+[*] Fixed getinstancefromstate.
+[+] From last update: Added PATCH method to syn.request.
+```
