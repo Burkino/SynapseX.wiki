@@ -2084,3 +2084,8 @@ before you ask: getsynasset only works on your client, obviously
 [*] Fixed getinstancefromstate.
 [+] From last update: Added PATCH method to syn.request.
 ```
+
+2.9.2d
+```
+[*] Fixed decompiler failures for scripts in StarterPlayerScripts.
+```
