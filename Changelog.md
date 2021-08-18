@@ -2089,3 +2089,8 @@ before you ask: getsynasset only works on your client, obviously
 ```
 [*] Fixed decompiler failures for scripts in StarterPlayerScripts.
 ```
+
+2.9.3
+```
+[*] Updated.
+```
