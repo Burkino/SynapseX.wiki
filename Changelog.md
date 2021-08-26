@@ -2102,3 +2102,8 @@ Ex:
   debug.getstack(coroutine.running(), 1)
 [*] This updated changed some internals significantly that could break some paid hubs. Please wait for your hub to update before complaining to me.
 ```
+
+2.10.1
+```
+[*] Updated.
+```
