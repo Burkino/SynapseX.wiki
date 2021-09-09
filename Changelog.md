@@ -2118,3 +2118,9 @@ Ex:
 ```
 [*] Updated. (again lol)
 ```
+
+2.10.4
+```
+[*] Updated.
+[!] Please restart your UI for this update.
+```
