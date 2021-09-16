@@ -2132,3 +2132,10 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Updated.
 ```
+
+2.11.0
+```
+[+] Added support for TLS secured websockets (wss) to syn.websocket API.
+  [!] Note: I also changed the library to a different one - report any issues/similar.
+[*] Fixed setfflag.
+```
