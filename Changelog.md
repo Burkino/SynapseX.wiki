@@ -2127,3 +2127,8 @@ Ex:
 [+] This update adds ANSI escape sequence support to the console. (if your on Windows 10+)
 Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences
 ```
+
+2.10.6
+```
+[*] Updated.
+```
