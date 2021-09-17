@@ -2139,3 +2139,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
   [!] Note: I also changed the library to a different one - report any issues/similar.
 [*] Fixed setfflag.
 ```
+
+2.11.0b
+```
+[*] Crashes from v2.10.6 to now with certain scripts should be fixed.
+```
