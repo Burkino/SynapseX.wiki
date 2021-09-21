@@ -2144,3 +2144,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Crashes from v2.10.6 to now with certain scripts should be fixed.
 ```
+
+2.11.1
+```
+[+] WebSockets now have the same headers as syn.request (Syn-Fingerprint/Syn-User-Identifier) along with the User-Agent.
+```
