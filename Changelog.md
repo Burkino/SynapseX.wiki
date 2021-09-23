@@ -2149,3 +2149,9 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [+] WebSockets now have the same headers as syn.request (Syn-Fingerprint/Syn-User-Identifier) along with the User-Agent.
 ```
+
+2.11.2
+```
+[*] Updated.
+[!] Sorry for the later update today - got stuck on a dumb bug. Enjoy!
+```
