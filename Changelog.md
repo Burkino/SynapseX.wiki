@@ -2155,3 +2155,10 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 [*] Updated.
 [!] Sorry for the later update today - got stuck on a dumb bug. Enjoy!
 ```
+
+2.12.0
+```
+[+] ZIndex has been added to all Drawing API objects. See documentation for details.
+  - Note: ZIndex supports -2,147,483,647 to 2,147,483,647 (whole numbers) as indicies in SX.
+[*] Fixed freezing/crashing with 'beta' app.
+```
