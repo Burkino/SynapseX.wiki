@@ -2163,3 +2163,13 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 [*] Fixed freezing/crashing with 'beta' app.
 [*] Fixed Drawing API borders being 20px off.
 ```
+
+2.12.0b
+```
+[*] Fixed .ZIndex getter returning a boolean instead of an integer. (lol)
+```
+
+2.12.1
+```
+[*] Updated.
+```
