@@ -2178,4 +2178,5 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Updated.
 [!] Sorry for late update - had to fix some decompiler issues.
+[-] Removed dumpstring.
 ```
