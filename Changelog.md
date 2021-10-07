@@ -2173,3 +2173,9 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Updated.
 ```
+
+2.12.2
+```
+[*] Updated.
+[!] Sorry for late update - had to fix some decompiler issues.
+```
