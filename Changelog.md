@@ -2180,3 +2180,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 [!] Sorry for late update - had to fix some decompiler issues.
 [-] Removed dumpstring.
 ```
+
+2.13.0
+```
+[*] Updated.
+```
