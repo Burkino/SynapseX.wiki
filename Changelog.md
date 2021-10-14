@@ -2185,3 +2185,10 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Updated.
 ```
+
+2.13.0b
+```
+[*] Fixed firetouchinterest crashes.
+[*] Fixed get/sethiddenproperty/similar crashes.
+[*] Fixed error mismatches/debug.getinfo.
+```
