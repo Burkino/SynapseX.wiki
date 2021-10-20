@@ -2192,3 +2192,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 [*] Fixed get/sethiddenproperty/similar crashes.
 [*] Fixed error mismatches/debug.getinfo.
 ```
+
+2.13.1
+```
+[*] Updated.
+```
