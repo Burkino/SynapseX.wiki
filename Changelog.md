@@ -2197,3 +2197,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Updated.
 ```
+
+2.13.1b
+```
+[*] Fixed crashing issues/some games not working.
+```
