@@ -2202,3 +2202,8 @@ Read here: https://docs.microsoft.com/en-us/windows/console/console-virtual-term
 ```
 [*] Fixed crashing issues/some games not working.
 ```
+
+2.13.2
+```
+[*] Updated.
+```
