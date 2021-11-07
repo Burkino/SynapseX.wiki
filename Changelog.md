@@ -2225,3 +2225,8 @@ Conversation on V3rm thread https://v3rmillion.net/showthread.php?tid=1143721:
 Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method of getting corescripts functions... so have fun while it lasts
 3dsboy08: they are on a different global state and cause GC corruption due to that (bad things™ happen if there is a function from a diff global state in your thread's stack/anywhere else during a GC step)
 ```
+
+2.13.4
+```
+[*] Fixed decompiler not recognizing certain functions.
+```
