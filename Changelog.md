@@ -2230,3 +2230,9 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 ```
 [*] Fixed decompiler not recognizing certain functions.
 ```
+
+2.13.5
+```
+[*] Updated!
+[!] Sorry about the small downtime there, had to do some server updates.
+```
