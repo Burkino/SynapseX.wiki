@@ -2236,3 +2236,14 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 [*] Updated!
 [!] Sorry about the small downtime there, had to do some server updates.
 ```
+
+2.13.6
+```
+[*] Updated.
+[!] Sorry for the late update, had exams today. :(
+```
+
+2.13.6b
+```
+[*] Fixed getconnections crashes.
+```
