@@ -2247,3 +2247,8 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 ```
 [*] Fixed getconnections crashes.
 ```
+
+2.13.7
+```
+[*] Updated.
+```
