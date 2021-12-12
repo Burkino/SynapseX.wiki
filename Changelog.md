@@ -2252,3 +2252,16 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 ```
 [*] Updated.
 ```
+
+2.14.0
+```
+[*] Updated!
+[!] We are sorry for the super long downtime here - there were quite a few issues we needed to fix, and we should be fully ready to go now. This shouldnt happen in the future.
+[!] Some paid scripts/scripts with 'security' measures may require an update - please have them check dev-announcements for more details.
+```
+
+2.14.0b
+```
+[*] Fixed syn.set_thread_identity.
+[*] Fixed some paid scripts breaking.
+```
