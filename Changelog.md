@@ -2265,3 +2265,14 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 [*] Fixed syn.set_thread_identity.
 [*] Fixed some paid scripts breaking.
 ```
+
+2.14.1
+```
+[*] Due to a quite serious set of security vulnerabilities, the following changes have been made to the debug APIs:
+[!] debug.setstack: When you set a value in the stack, the type of the current value you are trying to replace must be the same type as its replacement. (so for example, you cant set a number where a string is currently)
+[!] debug.setupvalue: Removed support for setting upvalues of C functions. (nobody used this other than a crash method anyway)
+[!] debug.setproto: Removed. We are working on a much better way to achieve this anyway for V3.
+[!] debug.setconstant: Same restriction as debug.setstack.
+
+We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploited lead to some really serious consequences. :)
+```
