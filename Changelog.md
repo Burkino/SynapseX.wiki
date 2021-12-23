@@ -2279,3 +2279,10 @@ Kiriot22: I proudly showed it to 3ds and... he said he's gonna patch my method o
 
 We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploited lead to some really serious consequences. :)
 ```
+
+2.14.2
+```
+[*] Patched the stupid TextBox detection methods. (stop complaining to me about DW)
+[*] In essence, this will just return nil for :GetFocusedTextBox if the caller is not a SX function and a syn.protect_gui'd instance is selected. Along with that, TextBoxFocused/TextBoxFocusReleased connections will not be fired if a protect_gui'd instance is selected and the connection isn't a SX function. Don't come complaining if your stupid ass uses coroutine.wrap for the connection or some shit and it doesn't work.
+[!] Report any bypasses/stuff that broke because of this.
+```
