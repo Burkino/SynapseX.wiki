@@ -2286,3 +2286,9 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 [*] In essence, this will just return nil for :GetFocusedTextBox if the caller is not a SX function and a syn.protect_gui'd instance is selected. Along with that, TextBoxFocused/TextBoxFocusReleased connections will not be fired if a protect_gui'd instance is selected and the connection isn't a SX function. Don't come complaining if your stupid ass uses coroutine.wrap for the connection or some shit and it doesn't work.
 [!] Report any bypasses/stuff that broke because of this.
 ```
+
+2.14.3b
+```
+[*] Updated.
+[*] Fixed inaccurate error messages for metamethod invocations.
+```
