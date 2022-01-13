@@ -2292,3 +2292,8 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 [*] Updated.
 [*] Fixed inaccurate error messages for metamethod invocations.
 ```
+
+2.14.4
+```
+[*] Updated.
+```
