@@ -2297,3 +2297,8 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Updated.
 ```
+
+2.14.5
+```
+[*] Updated.
+```
