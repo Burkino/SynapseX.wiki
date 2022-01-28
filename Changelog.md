@@ -1,6 +1,4 @@
-1.0.0
-```
-[!] No changelogs for the official first release [!]
+1.0No changelogs for the official first release [!]
 ```
 
 1.0.0b
@@ -2307,4 +2305,9 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed stack overflow hookmetamethod detection.
 [*] Fixed property functions.
+```
+
+2.14.6b
+```
+[*] Fixed getscripthash & getscriptclosure for LocalScripts.
 ```
