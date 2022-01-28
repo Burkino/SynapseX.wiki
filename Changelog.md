@@ -2302,3 +2302,9 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Updated.
 ```
+
+2.14.6
+```
+[*] Fixed stack overflow hookmetamethod detection.
+[*] Fixed property functions.
+```
