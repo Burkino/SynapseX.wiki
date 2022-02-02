@@ -2311,3 +2311,8 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed getscripthash & getscriptclosure for LocalScripts.
 ```
+
+2.14.7
+```
+[*] Updated.
+```
