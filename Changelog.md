@@ -1,4 +1,6 @@
-1.0No changelogs for the official first release [!]
+1.0
+```
+No changelogs for the official first release [!]
 ```
 
 1.0.0b
@@ -2325,4 +2327,11 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 2.14.7e
 ```
 [*] Fixed stuck on scanning.
+```
+
+2.14.8b
+```
+[*] Updated.
+[*] Fixed some random crashes.
+[!] Sorry for not pinging earlier, forgot to ping for the initial update - :)
 ```
