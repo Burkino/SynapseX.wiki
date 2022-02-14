@@ -2345,3 +2345,9 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed crashes in DW.
 ```
+
+2.14.9c
+```
+[*] Fixed.
+[!] Happy Valentines day!
+```
