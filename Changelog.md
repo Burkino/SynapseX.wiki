@@ -2351,3 +2351,9 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 [*] Fixed.
 [!] Happy Valentines day!
 ```
+
+2.14.10
+```
+[*] Updated.
+[*] Fixed getgc/debug.getproto starting at 0 for the results table.
+```
