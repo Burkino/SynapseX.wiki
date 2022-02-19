@@ -2366,3 +2366,4 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 2.14.10c
 ```
 [+] Added support for screen-scaling to Drawing API.
+```
