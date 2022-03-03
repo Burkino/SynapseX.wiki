@@ -2377,3 +2377,8 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed firetouchinterest. (sorry for the delay, only heard bout it this morning lol)
 ```
+
+2.14.12
+```
+[*] Updated.
+```
