@@ -2387,3 +2387,13 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed stack functions returning incorrect results.
 ```
+
+2.14.13
+```
+[*] Updated.
+```
+
+2.14.13b
+```
+[*] Fixed stack traces not appearing in errors.
+```
