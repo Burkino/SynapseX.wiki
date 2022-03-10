@@ -2397,3 +2397,21 @@ We highly recommend updating to 2.14.1 ASAP, as the vulnerabilities when exploit
 ```
 [*] Fixed stack traces not appearing in errors.
 ```
+
+2.14.13d
+```
+[*] Improved stability of hookfunction on LClosures.
+[!] See above (below) for changes made.
+```
+```lua
+local function asd()
+  print('test')
+end
+
+local upval = 1
+local function hook()
+  print(upval) --> We used to have an exception to the LClosure rule if you only had 1 upvalue if the function had zero. This is no longer the case.
+end
+
+hookfunction(asd, hook) -- Errors.
+```
