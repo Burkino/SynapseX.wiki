@@ -2415,3 +2415,9 @@ end
 
 hookfunction(asd, hook) -- Errors.
 ```
+
+2.14.13e
+```
+[+] Added DELETE key as alternate keybind to open internal UI.
+[*] Fixed rconsole* functions formatting incorrectly.
+```
