@@ -2426,3 +2426,15 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.15.0
+```
+[*] Made attaching far more stable in general - please note as a result, manual attaching will now freeze while it attaches. This is normal - you should switch to AutoAttach/Launch anyway.
+[*] AutoAttach now uses the same engine as AutoLaunch. As such, AutoAttach will now get the same features of AutoLaunch.
+  [*] Note you don't need to worry about it breaking - AutoLaunch/Attach's launcher will automatically uninstall itself if you close the UI & has redundancies built in.
+[*] AutoLaunch/Attach should be far more stable now.
+[*] AutoLaunch/Attach now uninstalls/updates itself if it detects updates being required.
+[*] Fixed sxlib fully. Please note we added a new "Close" function you must use when you close your UI.
+[*] Required Internal UI to be enabled for AutoLaunch.
+[*] Internal UI and FPS unlocker are now enabled by default.
+```
