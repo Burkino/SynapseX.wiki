@@ -2438,3 +2438,12 @@ hookfunction(asd, hook) -- Errors.
 [*] Required Internal UI to be enabled for AutoLaunch.
 [*] Internal UI and FPS unlocker are now enabled by default.
 ```
+
+2.15.0b
+```
+[*] Reduced freeze time for manual attaching.
+  [*] Should hopefully fix disconnection issues.
+[*] AutoLaunch/Attach UI now matches the color scheme of the UI itself.
+[*] AutoLaunch/Attach UI now respects the TopMost option in Options.
+[*] Changed progress bars to look more modern.
+```
