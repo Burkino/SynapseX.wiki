@@ -2447,3 +2447,13 @@ hookfunction(asd, hook) -- Errors.
 [*] AutoLaunch/Attach UI now respects the TopMost option in Options.
 [*] Changed progress bars to look more modern.
 ```
+
+2.15.1
+```
+[*] Updated.
+```
+
+2.15.1b
+```
+[*] Fixed stack traces not appearing in errors. (again)
+```
