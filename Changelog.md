@@ -2457,3 +2457,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed stack traces not appearing in errors. (again)
 ```
+
+2.15.1c
+```
+[*] Fixed some more crashes.
+```
