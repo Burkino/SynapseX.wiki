@@ -2470,6 +2470,11 @@ hookfunction(asd, hook) -- Errors.
 [!] Make sure you now call .Close() before you exit your application, or AutoAttach will not work properly!
 ```
 
+2.15.1c b3
+```
+[*] Added 'Silent Launch' option that doesn't show the launcher UI with AutoLaunch/AutoAttach enabled.
+```
+
 2.15.1d
 ```
 [*] Fixed printconsole accidentally returning a value when it should not have.
