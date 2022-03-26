@@ -2462,3 +2462,10 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed some more crashes.
 ```
+
+2.15.1c b2 (sxlib only)
+```
+[*] Fixed UNKNOWN error on .Load().
+[*] Fixed failed to download decompiler files.
+[!] Make sure you now call .Close() before you exit your application, or AutoAttach will not work properly!
+```
