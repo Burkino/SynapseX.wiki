@@ -2469,3 +2469,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed failed to download decompiler files.
 [!] Make sure you now call .Close() before you exit your application, or AutoAttach will not work properly!
 ```
+
+2.15.1d
+```
+[*] Fixed printconsole accidentally returning a value when it should not have.
+```
