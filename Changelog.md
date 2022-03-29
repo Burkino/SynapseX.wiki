@@ -2479,3 +2479,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed printconsole accidentally returning a value when it should not have.
 ```
+
+2.15.1e
+```
+[*] Fixed .Function in getconnections & firesignal.
+```
