@@ -2484,3 +2484,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed .Function in getconnections & firesignal.
 ```
+
+2.15.2
+```
+[*] Updated.
+[!] There seems to be a bug with the AutoUpdate feature. Please restart the UI to get the update. (will fix now)
+```
