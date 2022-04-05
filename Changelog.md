@@ -2497,3 +2497,8 @@ hookfunction(asd, hook) -- Errors.
     - Fixed Humanoid events crashing.
     - Fixed .Touched event returning incorrect results.
 ```
+
+2.15.2c
+```
+[*] Fixed firesignal not working with Humanoid events.
+```
