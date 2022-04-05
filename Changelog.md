@@ -2490,3 +2490,10 @@ hookfunction(asd, hook) -- Errors.
 [*] Updated.
 [!] There seems to be a bug with the AutoUpdate feature. Please restart the UI to get the update. (will fix now)
 ```
+
+2.15.2b
+```
+[*] getconnections/firesignal fixes:
+    - Fixed Humanoid events crashing.
+    - Fixed .Touched event returning incorrect results.
+```
