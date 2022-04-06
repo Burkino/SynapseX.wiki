@@ -2511,3 +2511,9 @@ hookfunction(asd, hook) -- Errors.
 [*] Added OBS hide for Drawing library and internal UI to options.
 [!] This update requires a relaunch of the UI. Any weird errors you may get before updating the UI should be fixed when you restart it. Thanks!
 ```
+
+2.15.3b
+```
+[*] Fixed random crashes w/ scripts.
+[*] I also found another issue while fixing this one, should make things more stable as well!
+```
