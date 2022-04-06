@@ -2502,3 +2502,12 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed firesignal not working with Humanoid events.
 ```
+
+2.15.3
+```
+[*] Updated.
+[*] Fixed some launcher issues.
+[*] Fixed .Touched not working with firesignal.
+[*] Added OBS hide for Drawing library and internal UI to options.
+[!] This update requires a relaunch of the UI. Any weird errors you may get before updating the UI should be fixed when you restart it. Thanks!
+```
