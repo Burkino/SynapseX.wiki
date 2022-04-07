@@ -2517,3 +2517,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed random crashes w/ scripts.
 [*] I also found another issue while fixing this one, should make things more stable as well!
 ```
+
+2.15.3c
+```
+[*] Fixed some kicking issues. Use AutoAttach/AutoLaunch if you got them earlier.
+```
