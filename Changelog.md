@@ -2522,3 +2522,11 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed some kicking issues. Use AutoAttach/AutoLaunch if you got them earlier.
 ```
+
+2.15.4b
+```
+[*] Updated.
+
+[*] Fixed crashes on attaching from last (attempt) at this update.
+[!] Sorry for the somewhat long update!
+```
