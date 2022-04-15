@@ -2530,3 +2530,10 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed crashes on attaching from last (attempt) at this update.
 [!] Sorry for the somewhat long update!
 ```
+
+2.15.4c
+```
+[*] Fixed random instance exits for users using AutoAttach/Launch.
+[*] Fixed invalid instance names being passed causing crashes in some circumstances w/ internal metamethod hooks.
+[*] Improved performance of internal metamethod hooks.
+```
