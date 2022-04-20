@@ -2537,3 +2537,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed invalid instance names being passed causing crashes in some circumstances w/ internal metamethod hooks.
 [*] Improved performance of internal metamethod hooks.
 ```
+
+2.15.5
+```
+[*] Updated.
+```
