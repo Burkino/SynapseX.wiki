@@ -2542,3 +2542,18 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.15.5b
+```
+[*] Fixed loadstring resetting untouched flag on the calling environment.
+```
+
+2.15.5c
+```
+[*] Fixed table.move crashing in some circumstances.
+```
+
+2.15.5d
+```
+[*] Fixed string to numeric conversion in custom functions.
+```
