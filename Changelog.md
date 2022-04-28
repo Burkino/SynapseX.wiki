@@ -2557,3 +2557,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed string to numeric conversion in custom functions.
 ```
+
+2.15.6
+```
+[*] Updated.
+```
