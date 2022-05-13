@@ -2567,3 +2567,19 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.15.8
+```
+[*] Updated.
+```
+
+2.15.8b
+```
+[*] Fixed crashes w/ some scripts.
+[!] Server performance should be recovering - sorry about that!
+```
+
+2.15.8c
+```
+[*] Fixed 'getloadedmodules' crashing.
+```
