@@ -2583,3 +2583,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed 'getloadedmodules' crashing.
 ```
+
+2.15.8d
+```
+[*] Added __iter support to decompiler.
+[*] Fixed ACE vulnerability.
+```
