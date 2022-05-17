@@ -2589,3 +2589,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Added __iter support to decompiler.
 [*] Fixed ACE vulnerability.
 ```
+
+2.15.8e
+```
+[*] Fixed metatable hook detection method.
+```
