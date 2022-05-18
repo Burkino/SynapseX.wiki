@@ -2594,3 +2594,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed metatable hook detection method.
 ```
+
+2.15.9
+```
+[*] Updated.
+```
