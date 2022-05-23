@@ -2599,3 +2599,13 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.16.0
+```
+[*] Fixed potential instability issue at attach time.
+[*] Fixed potential instability issue with certain scripts in the VM.
+[*] Fixed issue with debug.getproto(s) causing potential instability.
+[*] Fixed issue with cloneref causing potential instability.
+[*] Fixed a detection method for hookfunction with the source and target being a LClosure.
+[*] Fixed further instability issues with hookfunction on LClosures.
+```
