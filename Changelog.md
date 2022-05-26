@@ -2609,3 +2609,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed a detection method for hookfunction with the source and target being a LClosure.
 [*] Fixed further instability issues with hookfunction on LClosures.
 ```
+
+2.16.1
+```
+[*] Updated.
+```
