@@ -2619,3 +2619,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.16.2b
+```
+[*] Fixed dumb detection method.
+```
