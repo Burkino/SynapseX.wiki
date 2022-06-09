@@ -2629,3 +2629,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed (yet another) hookmethod/hookmetamethod detection.
 ```
+
+2.16.2d
+```
+[*] Fixed edge-case causing crashes from last update.
+```
