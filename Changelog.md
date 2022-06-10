@@ -2640,3 +2640,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Updated.
 [*] (Hopefully!) fixed crashes from last update
 ```
+
+2.16.3c
+```
+[*] fixed getsenv.
+```
