@@ -2634,3 +2634,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed edge-case causing crashes from last update.
 ```
+
+2.16.3b
+```
+[*] Updated.
+[*] (Hopefully!) fixed crashes from last update
+```
