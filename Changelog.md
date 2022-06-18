@@ -2645,3 +2645,20 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] fixed getsenv.
 ```
+
+2.16.4
+```
+[*] Updated.
+[*] Fixed crash with long-yielding functions.
+```
+
+2.16.4b
+```
+[*] Fixed a rare crash in the following functions:
+    - checkcaller
+    - getpointerfromstate
+    - getinstancefromstate
+    - getsenv
+[*] Fixed instability issues in getcallingscript.
+[*] Fixed VM crash with certain SecureLua scripts.
+```
