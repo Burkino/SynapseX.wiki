@@ -2662,3 +2662,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed instability issues in getcallingscript.
 [*] Fixed VM crash with certain SecureLua scripts.
 ```
+
+2.16.5
+```
+[*] Updated.
+```
