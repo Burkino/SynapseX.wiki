@@ -2667,3 +2667,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.16.5c
+```
+[*] Fixed checkcaller bypass.
+```
