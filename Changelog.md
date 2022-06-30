@@ -2678,3 +2678,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Updated.
 [!] Note a lot of things changed this update - please report any functions that broke in #bug-reports. Thanks!
 ```
+
+2.16.6b
+```
+[*] Fixed firetouchinterest.
+```
