@@ -2688,3 +2688,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.16.7b
+```
+[*] Fixed getpcdprop.
+```
