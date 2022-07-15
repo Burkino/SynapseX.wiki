@@ -2693,3 +2693,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed getpcdprop.
 ```
+
+2.16.7c
+```
+[*] Fixed getconnections/firesignal.
+```
