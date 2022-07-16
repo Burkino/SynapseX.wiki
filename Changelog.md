@@ -2698,3 +2698,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed getconnections/firesignal.
 ```
+
+2.17.0
+```
+[*] syn.protect_gui instances are now hidden from ContentProvider:PreloadAsync.
+[*] Improved speed of various API functions.
+```
