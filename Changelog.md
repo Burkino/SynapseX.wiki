@@ -2704,3 +2704,8 @@ hookfunction(asd, hook) -- Errors.
 [*] syn.protect_gui instances are now hidden from ContentProvider:PreloadAsync.
 [*] Improved speed of various API functions.
 ```
+
+2.17.1
+```
+[*] Updated.
+```
