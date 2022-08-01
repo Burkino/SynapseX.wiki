@@ -2714,3 +2714,11 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.18.0
+```
+[*] Added purchase prompt protection. This protects against malicious scripts from making purchases on your behalf.
+    - When you click the 'Buy' button, a message box to confirm you authorized the purchase will pop-up.
+    - At that point, you can choose to either confirm the purchase, or deny the purchase request (and optionally block any future purchase prompts from that instance)
+    - If you find any bypasses, make sure to report it! Thanks!
+```
