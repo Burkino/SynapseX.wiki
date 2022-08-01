@@ -2722,3 +2722,10 @@ hookfunction(asd, hook) -- Errors.
     - At that point, you can choose to either confirm the purchase, or deny the purchase request (and optionally block any future purchase prompts from that instance)
     - If you find any bypasses, make sure to report it! Thanks!
 ```
+
+2.18.0b
+```
+[*] Added support for passes, bundles, and character items to purchase prompt protection.
+[*] Added more info about the item to the purchase prompt message-box.
+[*] Fixed Unicode characters looking wrong in the purchase prompt message-box.
+```
