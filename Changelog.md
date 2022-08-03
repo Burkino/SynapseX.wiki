@@ -2729,3 +2729,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Added more info about the item to the purchase prompt message-box.
 [*] Fixed Unicode characters looking wrong in the purchase prompt message-box.
 ```
+
+2.18.1
+```
+[*] Updated.
+```
