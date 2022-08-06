@@ -2730,7 +2730,14 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed Unicode characters looking wrong in the purchase prompt message-box.
 ```
 
-2.18.1
+2.18.1 (reverted)
 ```
 [*] Updated.
+```
+
+2.18.0d
+```
+[*] Fixed syn.queue_on_teleport.
+    [!] Something funny - it looks like this was a literal 1 bit miscompile by MSVC, as I checked with a disassembler and a single god-damn bit of the type number changed for some unknown reason in the syn.queue_on_teleport function on that specific build. Unironically probably cosmic rays: https://www.youtube.com/watch?v=AaZ_RSt0KP8
+    [!] Make sure to buy more copies so I can buy ECC RAM for my workstation so this doesnt happen again! :rofl:
 ```
