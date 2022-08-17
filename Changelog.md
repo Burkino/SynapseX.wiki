@@ -2751,3 +2751,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed detection method.
 ```
+
+2.18.3
+```
+[*] Updated.
+```
