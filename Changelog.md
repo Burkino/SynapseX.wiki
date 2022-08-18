@@ -2756,3 +2756,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.18.3b
+```
+[*] Fixed freezing on teleport without AutoAttach/Launch enabled.
+```
