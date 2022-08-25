@@ -2761,3 +2761,13 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed freezing on teleport without AutoAttach/Launch enabled.
 ```
+
+2.18.4
+```
+[*] Updated.
+```
+
+2.18.4b
+```
+[*] Fixed getsenv.
+```
