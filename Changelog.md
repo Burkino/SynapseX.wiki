@@ -2776,3 +2776,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.18.5b
+```
+[*] Fixed decompiler.
+```
