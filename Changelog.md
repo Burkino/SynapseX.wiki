@@ -2781,3 +2781,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed decompiler.
 ```
+
+2.18.5e
+```
+[*] Fixed latest detection method (wooo!)
+```
