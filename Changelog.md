@@ -2786,3 +2786,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed latest detection method (wooo!)
 ```
+
+2.19.0b
+```
+[*] Fixed 'unsupported client option' errors.
+```
