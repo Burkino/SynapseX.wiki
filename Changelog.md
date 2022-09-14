@@ -2791,3 +2791,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed 'unsupported client option' errors.
 ```
+
+2.19.1
+```
+[*] Updated.
+```
