@@ -2796,3 +2796,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.19.1b
+```
+[*] Fixed issues from last update.
+```
