@@ -2801,3 +2801,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed issues from last update.
 ```
+
+2.19.2
+```
+[*] Updated.
+[!] The crash on launch issue should be fixed via server update - restart your instance it happens.
+```
