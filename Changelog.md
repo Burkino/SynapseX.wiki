@@ -2807,3 +2807,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Updated.
 [!] The crash on launch issue should be fixed via server update - restart your instance it happens.
 ```
+
+2.19.3
+```
+[*] Updated.
+```
