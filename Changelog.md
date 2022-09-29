@@ -2817,3 +2817,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.19.4b
+```
+[*] Fixed regression causing crashes with debug API.
+```
