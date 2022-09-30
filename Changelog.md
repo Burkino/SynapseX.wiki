@@ -2822,3 +2822,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed regression causing crashes with debug API.
 ```
+
+2.19.4c
+```
+[*] Fixed crash with debug.setconstant.
+```
