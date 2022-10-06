@@ -2827,3 +2827,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash with debug.setconstant.
 ```
+
+2.19.5
+```
+[*] Updated.
+```
