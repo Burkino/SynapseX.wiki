@@ -2832,3 +2832,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.19.5c
+```
+[*] Fixed crash with AutoLaunch/AutoAttach.
+```
