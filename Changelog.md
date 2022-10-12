@@ -2837,3 +2837,13 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash with AutoLaunch/AutoAttach.
 ```
+
+2.19.6
+```
+[*] Updated.
+```
+
+2.19.6b
+```
+[*] Fixed ScriptContext.Error protection breaking.
+```
