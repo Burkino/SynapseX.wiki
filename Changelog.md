@@ -2847,3 +2847,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed ScriptContext.Error protection breaking.
 ```
+
+2.20.0
+```
+[*] Actually fixed issues mentioned last (attempted) update.
+```
