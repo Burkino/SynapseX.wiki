@@ -2862,3 +2862,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed FS sandbox breakout.
 ```
+
+2.20.2
+```
+[*] Added back proper Alt+Enter fullscreen support!
+```
