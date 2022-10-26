@@ -2867,3 +2867,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Added back proper Alt+Enter fullscreen support!
 ```
+
+2.20.3
+```
+[*] Updated.
+```
