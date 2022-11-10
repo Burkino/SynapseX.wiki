@@ -2895,3 +2895,11 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash on launch for some users.
 ```
+
+2.20.5d
+```
+[*] Fixed multiple calls to getconnections not keeping .Enabled state.
+[*] Fixed getsenv/getmenv crashing if an invalid script instance was passed.
+[*] Improved performance of enabling/disabling connections.
+[*] Fixed syn.set_thread_identity.
+```
