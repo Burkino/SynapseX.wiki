@@ -2884,3 +2884,14 @@ hookfunction(asd, hook) -- Errors.
 [-] Removed 'setsimulationradius'. (been patched forever now)
 [!] A lot of things changed this update. Report any regressions (especially in the connections APIs) to #bug-reports. Thanks!
 ```
+
+2.20.5b
+```
+[*] Fixed signal APIs crashing with no connections.
+[*] Fixed crashes for some users.
+```
+
+2.20.5c
+```
+[*] Fixed crash on launch for some users.
+```
