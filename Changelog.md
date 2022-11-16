@@ -2903,3 +2903,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Improved performance of enabling/disabling connections.
 [*] Fixed syn.set_thread_identity.
 ```
+
+2.20.6
+```
+[*] Updated.
+```
