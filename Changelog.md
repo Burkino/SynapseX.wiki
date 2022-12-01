@@ -2908,3 +2908,15 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.20.7
+```
+[*] Updated.
+[*] Fixed crash with invalid arguments being passed to 'cloneref'.
+[*] Fixed setfenv discrepancy with certain scripts. 
+```
+
+2.20.7b
+```
+[*] Fixed syn.set_thread_identity.
+```
