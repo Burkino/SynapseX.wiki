@@ -2920,3 +2920,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed syn.set_thread_identity.
 ```
+
+2.20.9b
+```
+[*] Updated.
+```
