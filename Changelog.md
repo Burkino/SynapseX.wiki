@@ -2925,3 +2925,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.21.0b
+```
+[*] Fixed RCE vulnerability.
+[+] Increased upvalue limit to 200.
+```
