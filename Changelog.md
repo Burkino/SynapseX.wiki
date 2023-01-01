@@ -2931,3 +2931,18 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed RCE vulnerability.
 [+] Increased upvalue limit to 200.
 ```
+
+2.22.0
+```
+[*] Added Parallel Lua support.
+    [*] Added `syn.on_actor_created` event for monitoring new Actors being created.
+    [*] Added `<void> syn.run_on_actor(<string> source, <string?> extra_data)` to execute on an Actor state.
+    [*] Added `<table<Actor>> getactors()` to get the loaded Actors.
+    [*] Added `<bool> isactor()` to check if you are executing in an Actor or not.
+    [*] Added `<bool> checkparallel()` to check if you are executing in parallel/de-synchronized mode or not.
+[*] Added support for communication between Actors/main global-state.
+    [*] Added `<string id, SynSignal signal> syn.create_comm_channel()` to create a communication channel.
+    [*] Added `<SynSignal> syn.get_comm_channel(<string> id)` to get a communication channel.
+    [*] Added `Fire` and `Connect` methods so you can communicate data between actors & the main global-state.
+[*] More details/guide on how to use are available on the thread.
+```
