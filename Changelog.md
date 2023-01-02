@@ -2946,3 +2946,8 @@ hookfunction(asd, hook) -- Errors.
     [*] Added `Fire` and `Connect` methods so you can communicate data between actors & the main global-state.
 [*] More details/guide on how to use are available on the thread.
 ```
+
+2.20.1
+```
+[*] Added support for RunContext Client Script instances for functions that take a LocalScript/ModuleScript parameter (getsenv, decompile, getscripthash, getscriptclosure).
+```
