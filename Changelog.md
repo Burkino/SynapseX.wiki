@@ -2951,13 +2951,13 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Added support for RunContext Client Script instances for functions that take a LocalScript/ModuleScript parameter (getsenv, decompile, getscripthash, getscriptclosure).
 ```
-2.22.22
+2.22.2
 ```
 [*] Updated.
 [*] Happy all-twos update!
 ```
 
-2.22.23
+2.22.3
 ```
 [*] Updated.
 ```
