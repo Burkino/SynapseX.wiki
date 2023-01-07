@@ -2961,3 +2961,10 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.22.3c
+```
+[*] Fixed race condition with `syn.run_on_actor` not having S^X functions initialized on recently-created Actors.
+[*] Fixed intermittent crash with large amounts of Actors.
+[*] Fixed freezing from last attempt at this update.
+```
