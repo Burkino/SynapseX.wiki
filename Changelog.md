@@ -2968,3 +2968,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed intermittent crash with large amounts of Actors.
 [*] Fixed freezing from last attempt at this update.
 ```
+
+2.23.3d
+```
+[*] Fixed FPS drops from last update.
+```
