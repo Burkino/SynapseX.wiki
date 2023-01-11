@@ -2973,3 +2973,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed FPS drops from last update.
 ```
+
+2.22.4
+```
+[*] Updated.
+```
