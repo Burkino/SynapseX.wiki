@@ -2983,3 +2983,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.22.5b
+```
+[*] Fixed memory leak while not using AutoLaunch/Attach.
+```
