@@ -2999,3 +2999,13 @@ hookfunction(asd, hook) -- Errors.
 [*] Updated.
 [!] Since there was a banwave for other executors today, make sure to use AutoLaunch/AutoAttach and an alt for now. You should:tm: be fine, but be sure to keep up to date with latest info.
 ```
+
+2.22.9
+```
+[*] Updated.
+```
+
+2.22.9b
+```
+[*] Fixed crash when equipping a tool.
+```
