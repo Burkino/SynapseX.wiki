@@ -3009,3 +3009,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash when equipping a tool.
 ```
+
+2.22.10
+```
+[*] Updated.
+```
