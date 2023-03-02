@@ -3024,3 +3024,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed Actor functions.
 ```
+
+2.22.12
+```
+[*] Updated.
+```
