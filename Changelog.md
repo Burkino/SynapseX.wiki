@@ -3029,3 +3029,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.22.12b
+```
+[*] Fixed crash in getconnections/firesignal w/ GetPropertyChangedSignal connections.
+```
