@@ -3034,3 +3034,20 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash in getconnections/firesignal w/ GetPropertyChangedSignal connections.
 ```
+
+2.23.0
+```
+[*] Fixed nasty stack corruption crash usually manifesting itself when calling firesignal. Probably caused many crashes in the past!
+[*] Fixed getconnections/firesignal with the following signals:
+    - Humanoid.HealthChanged
+    - Humanoid.Idled
+    - BasePart.Touched
+    - BasePart.TouchEnded
+    - BasePart.LocalSimulationTouched
+    - BasePart.StoppedTouching
+    - game.ItemChanged
+    - Button.MouseButton1Click
+    - ...and probably many more. Report any signals that are still broken in #bug-reports.
+[*] Fixed BasePart.Touched signals w/ getconnections not having valid .Function results.
+[*] Fixed memory leak when setting .Data in the Image drawing object.
+```
