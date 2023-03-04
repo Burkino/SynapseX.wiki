@@ -3051,3 +3051,10 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed BasePart.Touched signals w/ getconnections not having valid .Function results.
 [*] Fixed memory leak when setting .Data in the Image drawing object.
 ```
+
+2.23.0b
+```
+[*] Fixed getconnections/firesignal erroring instead of returning an empty table when no connections are present.
+[*] Fixed crash with GetPropertyChangedSignal/GetInstanceAddedSignal w/ getconnections/firesignal.
+[*] Removed Image memleak fix for now due to issues with NVIDIA drivers.
+```
