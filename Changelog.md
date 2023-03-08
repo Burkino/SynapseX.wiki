@@ -3058,3 +3058,8 @@ hookfunction(asd, hook) -- Errors.
 [*] Fixed crash with GetPropertyChangedSignal/GetInstanceAddedSignal w/ getconnections/firesignal.
 [*] Removed Image memleak fix for now due to issues with NVIDIA drivers.
 ```
+
+2.23.1
+```
+[*] Updated.
+```
