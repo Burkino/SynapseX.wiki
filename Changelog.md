@@ -3088,3 +3088,8 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed crash on attach.
 ```
+
+2.23.7
+```
+[*] Updated.
+```
