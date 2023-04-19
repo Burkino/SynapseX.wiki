@@ -3098,3 +3098,13 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Updated.
 ```
+
+2.23.9
+```
+[*] Updated.
+```
+
+2.23.9b
+```
+[*] Fixed syn.set_thread_identity for the 42 millionth time. (I really need to add a test for this...)
+```
