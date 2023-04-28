@@ -3108,3 +3108,9 @@ hookfunction(asd, hook) -- Errors.
 ```
 [*] Fixed syn.set_thread_identity for the 42 millionth time. (I really need to add a test for this...)
 ```
+
+2.23.10
+```
+[*] Updated.
+[!] Sorry about the late update - had finals today! :(
+```
